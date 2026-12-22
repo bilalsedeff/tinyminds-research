@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">How soon does a struck pawn’s mind turn to the blow?</title>
+<desc id="d">Seven rows, one per state of the pawn, on a logarithmic time axis from 10 milliseconds to 10 seconds. Before: 3.5 to 8.7 seconds, except asleep at 50 milliseconds, and never when waiting on System 1. After: 17 to 61 milliseconds.</desc>
+<rect width="720" height="470" fill="#0d1117"/>
+<text x="16" y="28" font-size="18" fill="#efefef" font-weight="650">How soon does a struck pawn’s mind turn to the blow?</text>
+<text x="16" y="49.68" font-size="13" fill="#a6a6a6">Controlled scenes with stubbed models, before and after the change of 22 December 2026. Median time to</text>
+<text x="16" y="66.84" font-size="13" fill="#a6a6a6">asking for a new decision; the tail reaches the 95th percentile.</text>
+<circle cx="23.5" cy="98" r="5" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<text x="37" y="102" font-size="13" fill="#efefef">before</text>
+<path d="M105.62 91.5L112.12 98L105.62 104.5L99.12 98Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="119.12" y="102" font-size="13" fill="#efefef">after</text>
+<line x1="180" y1="143.5" x2="180" y2="437.5" stroke="#262c36" stroke-width="1"/>
+<text x="180" y="455.5" font-size="12" fill="#a6a6a6" text-anchor="middle">10 ms</text>
+<line x1="348.88" y1="143.5" x2="348.88" y2="437.5" stroke="#262c36" stroke-width="1"/>
+<text x="348.88" y="455.5" font-size="12" fill="#a6a6a6" text-anchor="middle">100 ms</text>
+<line x1="517.75" y1="143.5" x2="517.75" y2="437.5" stroke="#262c36" stroke-width="1"/>
+<text x="517.75" y="455.5" font-size="12" fill="#a6a6a6" text-anchor="middle">1 s</text>
+<line x1="686.63" y1="143.5" x2="686.63" y2="437.5" stroke="#262c36" stroke-width="1"/>
+<text x="686.63" y="455.5" font-size="12" fill="#a6a6a6" text-anchor="middle">10 s</text>
+<text x="16" y="167.5" font-size="13.5" fill="#efefef">Waiting on System 1</text>
+<text x="700" y="161.5" font-size="12" fill="#efefef" text-anchor="end">never asked: the old decision stood</text>
+<line x1="218.92" y1="170.5" x2="295.05" y2="170.5" stroke="#e76624" stroke-width="2"/>
+<path d="M218.92 164.26L225.16 170.5L218.92 176.74L212.68 170.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="209.92" y="174.5" font-size="12" fill="#efefef" text-anchor="end">17 ms</text>
+<text x="16" y="209.5" font-size="13.5" fill="#efefef">Waiting on System 2</text>
+<line x1="676.07" y1="198.5" x2="678.98" y2="198.5" stroke="#8b949e" stroke-width="2"/>
+<circle cx="676.07" cy="198.5" r="4.8" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<text x="667.07" y="202.5" font-size="12" fill="#efefef" text-anchor="end">8.7 s</text>
+<line x1="241.09" y1="212.5" x2="313.82" y2="212.5" stroke="#e76624" stroke-width="2"/>
+<path d="M241.09 206.26L247.33 212.5L241.09 218.74L234.85 212.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="232.09" y="216.5" font-size="12" fill="#efefef" text-anchor="end">23 ms</text>
+<text x="16" y="251.5" font-size="13.5" fill="#efefef">Reflecting</text>
+<line x1="611.54" y1="240.5" x2="616.11" y2="240.5" stroke="#8b949e" stroke-width="2"/>
+<circle cx="611.54" cy="240.5" r="4.8" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<text x="602.54" y="244.5" font-size="12" fill="#efefef" text-anchor="end">3.6 s</text>
+<line x1="312.62" y1="254.5" x2="427.72" y2="254.5" stroke="#e76624" stroke-width="2"/>
+<path d="M312.62 248.26L318.86 254.5L312.62 260.74L306.38 254.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="303.62" y="258.5" font-size="12" fill="#efefef" text-anchor="end">61 ms</text>
+<text x="16" y="293.5" font-size="13.5" fill="#efefef">Wording a line</text>
+<line x1="610.47" y1="282.5" x2="614.61" y2="282.5" stroke="#8b949e" stroke-width="2"/>
+<circle cx="610.47" cy="282.5" r="4.8" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<text x="601.47" y="286.5" font-size="12" fill="#efefef" text-anchor="end">3.5 s</text>
+<line x1="281.67" y1="296.5" x2="336.09" y2="296.5" stroke="#e76624" stroke-width="2"/>
+<path d="M281.67 290.26L287.91 296.5L281.67 302.74L275.43 296.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="272.67" y="300.5" font-size="12" fill="#efefef" text-anchor="end">40 ms</text>
+<text x="16" y="335.5" font-size="13.5" fill="#efefef">At rest</text>
+<line x1="636.78" y1="324.5" x2="641.3" y2="324.5" stroke="#8b949e" stroke-width="2"/>
+<circle cx="636.78" cy="324.5" r="4.8" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<text x="627.78" y="328.5" font-size="12" fill="#efefef" text-anchor="end">5.1 s</text>
+<line x1="277.91" y1="338.5" x2="352.45" y2="338.5" stroke="#e76624" stroke-width="2"/>
+<path d="M277.91 332.26L284.15 338.5L277.91 344.74L271.67 338.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="268.91" y="342.5" font-size="12" fill="#efefef" text-anchor="end">38 ms</text>
+<text x="16" y="377.5" font-size="13.5" fill="#efefef">On a walk</text>
+<line x1="637.16" y1="366.5" x2="640.67" y2="366.5" stroke="#8b949e" stroke-width="2"/>
+<circle cx="637.16" cy="366.5" r="4.8" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<text x="628.16" y="370.5" font-size="12" fill="#efefef" text-anchor="end">5.1 s</text>
+<line x1="279.82" y1="380.5" x2="346.64" y2="380.5" stroke="#e76624" stroke-width="2"/>
+<path d="M279.82 374.26L286.06 380.5L279.82 386.74L273.58 380.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="270.82" y="384.5" font-size="12" fill="#efefef" text-anchor="end">39 ms</text>
+<text x="16" y="419.5" font-size="13.5" fill="#efefef">Asleep</text>
+<line x1="298.04" y1="408.5" x2="374.59" y2="408.5" stroke="#8b949e" stroke-width="2"/>
+<circle cx="298.04" cy="408.5" r="4.8" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<text x="289.04" y="412.5" font-size="12" fill="#efefef" text-anchor="end">50 ms</text>
+<line x1="283.48" y1="422.5" x2="361.02" y2="422.5" stroke="#e76624" stroke-width="2"/>
+<path d="M283.48 416.26L289.72 422.5L283.48 428.74L277.24 422.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="274.48" y="426.5" font-size="12" fill="#efefef" text-anchor="end">41 ms</text>
+</svg>

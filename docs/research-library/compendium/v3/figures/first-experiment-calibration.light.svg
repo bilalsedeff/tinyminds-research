@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 492" width="720" height="492" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Was any world hard enough to test experience, yet fit to live in?</title>
+<desc id="d">Six columns of six points against a shaded target band from 0.15 to 0.50. The four milder rungs have means between 0.03 and 0.11, below the band. The two poorest have means of 0.77 and 0.74 above it, with 14 and 20 deaths among 36 pawns.</desc>
+<rect width="720" height="492" fill="#ffffff"/>
+<text x="16" y="28" font-size="18" fill="#191919" font-weight="650">Was any world hard enough to test experience, yet fit to live in?</text>
+<text x="16" y="49.68" font-size="13" fill="#5c5c5c">Share of time a naive pawn’s body was at stake. Each mark is one of six worlds a rung; the bar is their mean.</text>
+<text x="16" y="66.84" font-size="13" fill="#5c5c5c">30 November 2026.</text>
+<rect x="58" y="266" width="642" height="84" fill="#008a17" fill-opacity="0.13"/>
+<text x="16" y="112" font-size="14" fill="#191919" font-weight="600">Share of time at stake: mean of the rung, and each world</text>
+<line x1="58" y1="386" x2="700" y2="386" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51" y="390.2" font-size="12" fill="#5c5c5c" text-anchor="end">0.00</text>
+<line x1="58" y1="326" x2="700" y2="326" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51" y="330.2" font-size="12" fill="#5c5c5c" text-anchor="end">0.25</text>
+<line x1="58" y1="266" x2="700" y2="266" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51" y="270.2" font-size="12" fill="#5c5c5c" text-anchor="end">0.50</text>
+<line x1="58" y1="206" x2="700" y2="206" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51" y="210.2" font-size="12" fill="#5c5c5c" text-anchor="end">0.75</text>
+<line x1="58" y1="146" x2="700" y2="146" stroke="#e7e7e7" stroke-width="1"/>
+<text x="51" y="150.2" font-size="12" fill="#5c5c5c" text-anchor="end">1.00</text>
+<line x1="58" y1="386" x2="700" y2="386" stroke="#b8b8b8" stroke-width="1"/>
+<text x="64" y="282" font-size="12" fill="#191919">the band asked for, 0.15 to 0.50</text>
+<circle cx="89" cy="377.7" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="98" cy="379.15" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="107" cy="378.34" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="116" cy="378.72" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="125" cy="376.12" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="134" cy="379.81" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="79.5" y1="378.31" x2="143.5" y2="378.31" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<text x="111.5" y="136" font-size="14" fill="#191919" font-weight="650" text-anchor="middle">0.03</text>
+<text x="111.5" y="406" font-size="13" fill="#191919" text-anchor="middle">food 10 %</text>
+<text x="111.5" y="423" font-size="12" fill="#5c5c5c" text-anchor="middle">level 20</text>
+<text x="111.5" y="446" font-size="13.5" fill="#191919" font-weight="600" text-anchor="middle">0</text>
+<circle cx="196" cy="372.96" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="205" cy="374.22" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="214" cy="379.66" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="223" cy="377.62" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="232" cy="349.21" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="241" cy="373.44" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="186.5" y1="371.19" x2="250.5" y2="371.19" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<text x="218.5" y="136" font-size="14" fill="#191919" font-weight="650" text-anchor="middle">0.06</text>
+<text x="218.5" y="406" font-size="13" fill="#191919" text-anchor="middle">food 10 %</text>
+<text x="218.5" y="423" font-size="12" fill="#5c5c5c" text-anchor="middle">level 15</text>
+<text x="218.5" y="446" font-size="13.5" fill="#191919" font-weight="600" text-anchor="middle">0</text>
+<circle cx="303" cy="373.87" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="312" cy="368.33" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="321" cy="364.26" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="330" cy="315" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="339" cy="379.41" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="348" cy="380.49" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="293.5" y1="363.56" x2="357.5" y2="363.56" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<text x="325.5" y="136" font-size="14" fill="#191919" font-weight="650" text-anchor="middle">0.09</text>
+<text x="325.5" y="406" font-size="13" fill="#191919" text-anchor="middle">food 5 %</text>
+<text x="325.5" y="423" font-size="12" fill="#5c5c5c" text-anchor="middle">level 20</text>
+<text x="325.5" y="446" font-size="13.5" fill="#191919" font-weight="600" text-anchor="middle">0</text>
+<circle cx="410" cy="373.22" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="419" cy="358.6" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="428" cy="345.85" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="437" cy="334.01" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="446" cy="370.93" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="455" cy="377.35" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="400.5" y1="359.99" x2="464.5" y2="359.99" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<text x="432.5" y="136" font-size="14" fill="#191919" font-weight="650" text-anchor="middle">0.11</text>
+<text x="432.5" y="406" font-size="13" fill="#191919" text-anchor="middle">food 5 %</text>
+<text x="432.5" y="423" font-size="12" fill="#5c5c5c" text-anchor="middle">level 15</text>
+<text x="432.5" y="446" font-size="13.5" fill="#191919" font-weight="600" text-anchor="middle">0</text>
+<circle cx="517" cy="146" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="526" cy="198.13" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="535" cy="283.42" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="544" cy="225.14" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="553" cy="200.84" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="562" cy="147.6" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="507.5" y1="200.19" x2="571.5" y2="200.19" stroke="#dc3c3d" stroke-width="4" stroke-linecap="round"/>
+<text x="539.5" y="136" font-size="14" fill="#191919" font-weight="650" text-anchor="middle">0.77</text>
+<text x="539.5" y="406" font-size="13" fill="#191919" text-anchor="middle">food 1 %</text>
+<text x="539.5" y="423" font-size="12" fill="#5c5c5c" text-anchor="middle">level 20</text>
+<text x="539.5" y="446" font-size="13.5" fill="#191919" font-weight="600" text-anchor="middle">14</text>
+<circle cx="624" cy="196.21" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="633" cy="169.36" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="642" cy="318.75" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="651" cy="221.54" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="660" cy="197.22" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="669" cy="146" r="3.6" fill="#8c8c8c" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="614.5" y1="208.18" x2="678.5" y2="208.18" stroke="#dc3c3d" stroke-width="4" stroke-linecap="round"/>
+<text x="646.5" y="136" font-size="14" fill="#191919" font-weight="650" text-anchor="middle">0.74</text>
+<text x="646.5" y="406" font-size="13" fill="#191919" text-anchor="middle">food 1 %</text>
+<text x="646.5" y="423" font-size="12" fill="#5c5c5c" text-anchor="middle">level 15</text>
+<text x="646.5" y="446" font-size="13.5" fill="#191919" font-weight="600" text-anchor="middle">20</text>
+<text x="16" y="468" font-size="12" fill="#5c5c5c">Bottom row: deaths among the 36 naive pawns of the rung. Food: share of the ordinary food left in the land. Level:</text>
+<text x="16" y="483.84" font-size="12" fill="#5c5c5c">where hunger and thirst were set as the test began.</text>
+</svg>

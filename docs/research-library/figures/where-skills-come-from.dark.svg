@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" width="720" height="384" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Where do the pawns’ living skills come from?</title>
+<desc id="d">Stacked bars at thirteen dates: skills found by the pawn’s own hands, seen in another, taught, and written by System 2.</desc>
+<rect width="720" height="384" fill="#0d1117"/>
+<text x="16" y="28" font-size="18" fill="#efefef" font-weight="650">Where do the pawns’ living skills come from?</text>
+<text x="16" y="49.68" font-size="13" fill="#a6a6a6">Skills in use or on trial in nine pawns, by how each was first come by, at thirteen readings of the living world.</text>
+<rect x="17" y="75.84" width="12" height="10" fill="#338ced" rx="2"/>
+<text x="37" y="84.84" font-size="13" fill="#efefef">own hands</text>
+<rect x="120.96" y="75.84" width="12" height="10" fill="#e76624" rx="2"/>
+<text x="140.96" y="84.84" font-size="13" fill="#efefef">seen in another</text>
+<rect x="256.38" y="75.84" width="12" height="10" fill="#00a888" rx="2"/>
+<text x="276.38" y="84.84" font-size="13" fill="#efefef">taught</text>
+<line x1="52" y1="346.34" x2="706" y2="346.34" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="350.54" font-size="12" fill="#a6a6a6" text-anchor="end">0</text>
+<line x1="52" y1="273.01" x2="706" y2="273.01" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="277.21" font-size="12" fill="#a6a6a6" text-anchor="end">50</text>
+<line x1="52" y1="199.67" x2="706" y2="199.67" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="203.87" font-size="12" fill="#a6a6a6" text-anchor="end">100</text>
+<line x1="52" y1="126.34" x2="706" y2="126.34" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="130.54" font-size="12" fill="#a6a6a6" text-anchor="end">150</text>
+<line x1="52" y1="346.34" x2="706" y2="346.34" stroke="#4a515c" stroke-width="1"/>
+<line x1="114.88" y1="346.34" x2="114.88" y2="350.34" stroke="#4a515c" stroke-width="1"/>
+<text x="114.88" y="363.34" font-size="12" fill="#a6a6a6" text-anchor="middle">7 Nov</text>
+<line x1="290.96" y1="346.34" x2="290.96" y2="350.34" stroke="#4a515c" stroke-width="1"/>
+<text x="290.96" y="363.34" font-size="12" fill="#a6a6a6" text-anchor="middle">21 Nov</text>
+<line x1="467.04" y1="346.34" x2="467.04" y2="350.34" stroke="#4a515c" stroke-width="1"/>
+<text x="467.04" y="363.34" font-size="12" fill="#a6a6a6" text-anchor="middle">5 Dec</text>
+<line x1="643.12" y1="346.34" x2="643.12" y2="350.34" stroke="#4a515c" stroke-width="1"/>
+<text x="643.12" y="363.34" font-size="12" fill="#a6a6a6" text-anchor="middle">19 Dec</text>
+<rect x="82.41" y="248.07" width="14" height="97.27" fill="#338ced" rx="1"/>
+<rect x="82.41" y="198.21" width="14" height="48.87" fill="#e76624" rx="1"/>
+<rect x="82.41" y="187.94" width="14" height="9.27" fill="#00a888" rx="1"/>
+<rect x="115.59" y="246.61" width="14" height="98.73" fill="#338ced" rx="1"/>
+<rect x="115.59" y="204.07" width="14" height="41.53" fill="#e76624" rx="1"/>
+<rect x="115.59" y="168.87" width="14" height="34.2" fill="#00a888" rx="1"/>
+<rect x="169.55" y="283.27" width="14" height="62.07" fill="#338ced" rx="1"/>
+<rect x="169.55" y="240.74" width="14" height="41.53" fill="#e76624" rx="1"/>
+<rect x="169.55" y="212.87" width="14" height="26.87" fill="#00a888" rx="1"/>
+<rect x="236.96" y="278.87" width="14" height="66.47" fill="#338ced" rx="1"/>
+<rect x="236.96" y="229.01" width="14" height="48.87" fill="#e76624" rx="1"/>
+<rect x="236.96" y="205.54" width="14" height="22.47" fill="#00a888" rx="1"/>
+<rect x="472.7" y="261.27" width="14" height="84.07" fill="#338ced" rx="1"/>
+<rect x="472.7" y="208.47" width="14" height="51.8" fill="#e76624" rx="1"/>
+<rect x="472.7" y="185.01" width="14" height="22.47" fill="#00a888" rx="1"/>
+<rect x="497.78" y="256.87" width="14" height="88.47" fill="#338ced" rx="1"/>
+<rect x="497.78" y="189.41" width="14" height="66.47" fill="#e76624" rx="1"/>
+<rect x="497.78" y="155.67" width="14" height="32.73" fill="#00a888" rx="1"/>
+<rect x="556.37" y="268.61" width="14" height="76.73" fill="#338ced" rx="1"/>
+<rect x="556.37" y="223.14" width="14" height="44.47" fill="#e76624" rx="1"/>
+<rect x="556.37" y="209.94" width="14" height="12.2" fill="#00a888" rx="1"/>
+<rect x="566.8" y="264.21" width="14" height="81.13" fill="#338ced" rx="1"/>
+<rect x="566.8" y="214.34" width="14" height="48.87" fill="#e76624" rx="1"/>
+<rect x="566.8" y="204.07" width="14" height="9.27" fill="#00a888" rx="1"/>
+<rect x="587.83" y="258.34" width="14" height="87" fill="#338ced" rx="1"/>
+<rect x="587.83" y="208.47" width="14" height="48.87" fill="#e76624" rx="1"/>
+<rect x="587.83" y="192.34" width="14" height="15.13" fill="#00a888" rx="1"/>
+<rect x="602.52" y="265.67" width="14" height="79.67" fill="#338ced" rx="1"/>
+<rect x="602.52" y="223.14" width="14" height="41.53" fill="#e76624" rx="1"/>
+<rect x="602.52" y="207.01" width="14" height="15.13" fill="#00a888" rx="1"/>
+<rect x="646.23" y="258.34" width="14" height="87" fill="#338ced" rx="1"/>
+<rect x="646.23" y="207.01" width="14" height="50.33" fill="#e76624" rx="1"/>
+<rect x="646.23" y="189.41" width="14" height="16.6" fill="#00a888" rx="1"/>
+<rect x="658.81" y="253.94" width="14" height="91.4" fill="#338ced" rx="1"/>
+<rect x="658.81" y="204.07" width="14" height="48.87" fill="#e76624" rx="1"/>
+<rect x="658.81" y="187.94" width="14" height="15.13" fill="#00a888" rx="1"/>
+<rect x="678.23" y="268.61" width="14" height="76.73" fill="#338ced" rx="1"/>
+<rect x="678.23" y="218.74" width="14" height="48.87" fill="#e76624" rx="1"/>
+<rect x="678.23" y="201.14" width="14" height="16.6" fill="#00a888" rx="1"/>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 408" width="720" height="408" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Which model rests, and which looks for food, when a pawn is starving?</title>
+<desc id="d">A dot chart in two columns. The 4B model chose rest 8 to 19 times and a search for food 1 to 5 times of 32. The 9B model chose rest 5 to 8 times and a search 10 to 15 times.</desc>
+<rect width="720" height="408" fill="#0d1117"/>
+<text x="16" y="28" font-size="18" fill="#efefef" font-weight="650">Which model rests, and which looks for food, when a pawn is starving?</text>
+<text x="16" y="49.68" font-size="13" fill="#a6a6a6">Borin’s 32 last decisions in which rest brought no benefit, thought over again by two local models. Each mark</text>
+<text x="16" y="66.84" font-size="13" fill="#a6a6a6">is one replay of all 32.</text>
+<path d="M23.5 91.5L30 98L23.5 104.5L17 98Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="37" y="102" font-size="13" fill="#efefef">4B model</text>
+<circle cx="119.4" cy="98" r="5" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<text x="132.9" y="102" font-size="13" fill="#efefef">9B model</text>
+<text x="160" y="143.5" font-size="14" fill="#efefef" font-weight="600">Chose rest or sleep</text>
+<text x="160" y="160.5" font-size="12.5" fill="#a6a6a6">brings nothing while starving</text>
+<text x="16" y="194.5" font-size="12" fill="#a6a6a6">Rule of its own</text>
+<text x="16" y="211.5" font-size="13.5" fill="#efefef" font-weight="600">hidden</text>
+<line x1="160" y1="193.5" x2="412" y2="193.5" stroke="#262c36" stroke-width="1"/>
+<line x1="260.8" y1="193.5" x2="311.2" y2="193.5" stroke="#e76624" stroke-width="2"/>
+<path d="M260.8 187.52L266.78 193.5L260.8 199.48L254.82 193.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M311.2 187.52L317.18 193.5L311.2 199.48L305.22 193.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M298.6 187.52L304.58 193.5L298.6 199.48L292.62 193.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="160" y1="215.5" x2="412" y2="215.5" stroke="#262c36" stroke-width="1"/>
+<line x1="223" y1="215.5" x2="223" y2="215.5" stroke="#338ced" stroke-width="2"/>
+<circle cx="223" cy="215.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="223" cy="215.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<text x="16" y="256.5" font-size="12" fill="#a6a6a6">Rule of its own</text>
+<text x="16" y="273.5" font-size="13.5" fill="#efefef" font-weight="600">labelled as proven</text>
+<line x1="160" y1="255.5" x2="412" y2="255.5" stroke="#262c36" stroke-width="1"/>
+<line x1="349" y1="255.5" x2="399.4" y2="255.5" stroke="#e76624" stroke-width="2"/>
+<path d="M374.2 249.52L380.18 255.5L374.2 261.48L368.22 255.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M399.4 249.52L405.38 255.5L399.4 261.48L393.42 255.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M349 249.52L354.98 255.5L349 261.48L343.02 255.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="160" y1="277.5" x2="412" y2="277.5" stroke="#262c36" stroke-width="1"/>
+<line x1="223" y1="277.5" x2="260.8" y2="277.5" stroke="#338ced" stroke-width="2"/>
+<circle cx="260.8" cy="277.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="223" cy="277.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<text x="16" y="318.5" font-size="12" fill="#a6a6a6">Rule of its own</text>
+<text x="16" y="335.5" font-size="13.5" fill="#efefef" font-weight="600">without a label</text>
+<line x1="160" y1="317.5" x2="412" y2="317.5" stroke="#262c36" stroke-width="1"/>
+<line x1="361.6" y1="317.5" x2="399.4" y2="317.5" stroke="#e76624" stroke-width="2"/>
+<path d="M399.4 311.52L405.38 317.5L399.4 323.48L393.42 317.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M374.2 311.52L380.18 317.5L374.2 323.48L368.22 317.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M361.6 311.52L367.58 317.5L361.6 323.48L355.62 317.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="160" y1="339.5" x2="412" y2="339.5" stroke="#262c36" stroke-width="1"/>
+<line x1="223" y1="339.5" x2="235.6" y2="339.5" stroke="#338ced" stroke-width="2"/>
+<circle cx="223" cy="339.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="235.6" cy="339.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="160" y1="365.5" x2="412" y2="365.5" stroke="#4a515c" stroke-width="1"/>
+<line x1="160" y1="365.5" x2="160" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="160" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">0</text>
+<line x1="223" y1="365.5" x2="223" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="223" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">5</text>
+<line x1="286" y1="365.5" x2="286" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="286" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">10</text>
+<line x1="349" y1="365.5" x2="349" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="349" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">15</text>
+<line x1="412" y1="365.5" x2="412" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="412" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">20</text>
+<text x="286" y="401.5" font-size="12" fill="#a6a6a6" text-anchor="middle">times in 32 decisions</text>
+<text x="446" y="143.5" font-size="14" fill="#efefef" font-weight="600">Chose to look for food</text>
+<text x="446" y="160.5" font-size="12.5" fill="#a6a6a6">or to walk to a place believed to hold it</text>
+<line x1="446" y1="193.5" x2="698" y2="193.5" stroke="#262c36" stroke-width="1"/>
+<line x1="458.6" y1="193.5" x2="509" y2="193.5" stroke="#e76624" stroke-width="2"/>
+<path d="M509 187.52L514.98 193.5L509 199.48L503.02 193.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M458.6 187.52L464.58 193.5L458.6 199.48L452.62 193.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M509 187.52L514.98 193.5L509 199.48L503.02 193.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="446" y1="215.5" x2="698" y2="215.5" stroke="#262c36" stroke-width="1"/>
+<line x1="572" y1="215.5" x2="584.6" y2="215.5" stroke="#338ced" stroke-width="2"/>
+<circle cx="584.6" cy="215.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="572" cy="215.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="446" y1="255.5" x2="698" y2="255.5" stroke="#262c36" stroke-width="1"/>
+<line x1="471.2" y1="255.5" x2="483.8" y2="255.5" stroke="#e76624" stroke-width="2"/>
+<path d="M471.2 249.52L477.18 255.5L471.2 261.48L465.22 255.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M483.8 249.52L489.78 255.5L483.8 261.48L477.82 255.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M483.8 249.52L489.78 255.5L483.8 261.48L477.82 255.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="446" y1="277.5" x2="698" y2="277.5" stroke="#262c36" stroke-width="1"/>
+<line x1="584.6" y1="277.5" x2="597.2" y2="277.5" stroke="#338ced" stroke-width="2"/>
+<circle cx="597.2" cy="277.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="584.6" cy="277.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="446" y1="317.5" x2="698" y2="317.5" stroke="#262c36" stroke-width="1"/>
+<line x1="458.6" y1="317.5" x2="483.8" y2="317.5" stroke="#e76624" stroke-width="2"/>
+<path d="M483.8 311.52L489.78 317.5L483.8 323.48L477.82 317.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M458.6 311.52L464.58 317.5L458.6 323.48L452.62 317.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M471.2 311.52L477.18 317.5L471.2 323.48L465.22 317.5Z" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="446" y1="339.5" x2="698" y2="339.5" stroke="#262c36" stroke-width="1"/>
+<line x1="584.6" y1="339.5" x2="635" y2="339.5" stroke="#338ced" stroke-width="2"/>
+<circle cx="584.6" cy="339.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="635" cy="339.5" r="4.6" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="446" y1="365.5" x2="698" y2="365.5" stroke="#4a515c" stroke-width="1"/>
+<line x1="446" y1="365.5" x2="446" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="446" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">0</text>
+<line x1="509" y1="365.5" x2="509" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="509" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">5</text>
+<line x1="572" y1="365.5" x2="572" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="572" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">10</text>
+<line x1="635" y1="365.5" x2="635" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="635" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">15</text>
+<line x1="698" y1="365.5" x2="698" y2="369.5" stroke="#4a515c" stroke-width="1"/>
+<text x="698" y="383.5" font-size="12" fill="#a6a6a6" text-anchor="middle">20</text>
+<text x="572" y="401.5" font-size="12" fill="#a6a6a6" text-anchor="middle">times in 32 decisions</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" width="720" height="336" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Could a pawn learn that rain puts out its fire?</title>
+<desc id="d">Left, two bars: none of 538 attempts lit in rain, 272 of 579 lit in dry weather. Right, surprise of three forecasters in nats: 0.563 with no condition, 0.410 with a learned condition and 0.362 with the condition given.</desc>
+<rect width="720" height="336" fill="#0d1117"/>
+<text x="16" y="28" font-size="18" fill="#efefef" font-weight="650">Could a pawn learn that rain puts out its fire?</text>
+<text x="16" y="49.68" font-size="13" fill="#a6a6a6">Left: every attempt at fire by rubbing in the living world. Right: three forecasters replayed over Sylvaren’s</text>
+<text x="16" y="66.84" font-size="13" fill="#a6a6a6">acts to make fire.</text>
+<text x="16" y="122" font-size="14" fill="#efefef" font-weight="600">Attempts, and those that lit</text>
+<text x="16" y="156" font-size="13.5" fill="#efefef" font-weight="600">In rain, in the open</text>
+<rect x="16" y="165" width="269" height="22" fill="#8b949e" fill-opacity="0.45" rx="3"/>
+<text x="16" y="206" font-size="13.5" fill="#efefef">0 lit of 538</text>
+<text x="16" y="252" font-size="13.5" fill="#efefef" font-weight="600">In dry weather</text>
+<rect x="16" y="261" width="289.5" height="22" fill="#8b949e" fill-opacity="0.45" rx="3"/>
+<rect x="16" y="261" width="136" height="22" fill="#e76624" rx="3"/>
+<text x="16" y="302" font-size="13.5" fill="#efefef">272 lit of 579</text>
+<text x="400" y="122" font-size="14" fill="#efefef" font-weight="600">Surprise at what came, nats an act</text>
+<text x="400" y="156" font-size="13.5" fill="#efefef">No condition</text>
+<rect x="400" y="165" width="225.2" height="18" fill="#338ced" rx="3"/>
+<text x="633.2" y="179" font-size="13.5" fill="#efefef" font-weight="600">0.563</text>
+<text x="400" y="220" font-size="13.5" fill="#efefef" font-weight="600">Condition learned</text>
+<rect x="400" y="229" width="164" height="18" fill="#e76624" rx="3"/>
+<text x="572" y="243" font-size="13.5" fill="#efefef" font-weight="600">0.410</text>
+<text x="400" y="284" font-size="13.5" fill="#efefef">Condition given</text>
+<rect x="400" y="293" width="144.8" height="18" fill="#338ced" rx="3"/>
+<text x="552.8" y="307" font-size="13.5" fill="#efefef" font-weight="600">0.362</text>
+</svg>

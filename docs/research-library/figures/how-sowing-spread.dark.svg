@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Who sowed the wheat, and since when?</title>
+<desc id="d">Lines rising in steps over time, one for each pawn. Darian rises first, to about 60 in two days, and then hardly at all. Elena begins on 6 November, reaches about 150 within two days and ends at 468. Thordak ends at 291, Aelindra at 237, Sylvaren at 140, Vaelith at 128, Morgath at 117, Darian at 76, Grukha at 43 and Dungar at 3. The world stands still from 17 November to 4 December.</desc>
+<rect width="720" height="470" fill="#0d1117"/>
+<text x="16" y="28" font-size="18" fill="#efefef" font-weight="650">Who sowed the wheat, and since when?</text>
+<text x="16" y="49.68" font-size="13" fill="#a6a6a6">Patches of wheat sown by each pawn, added up from its first. 1,503 patches found in thirteen copies of the</text>
+<text x="16" y="66.84" font-size="13" fill="#a6a6a6">living world, 4 November to 22 December 2026.</text>
+<rect x="208.8" y="124" width="190.4" height="316" fill="#161b22"/>
+<text x="304" y="140" font-size="12" fill="#a6a6a6" text-anchor="middle">the world stood still</text>
+<line x1="52" y1="440" x2="612" y2="440" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="444.2" font-size="12" fill="#a6a6a6" text-anchor="end">0</text>
+<line x1="52" y1="376.8" x2="612" y2="376.8" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="381" font-size="12" fill="#a6a6a6" text-anchor="end">100</text>
+<line x1="52" y1="313.6" x2="612" y2="313.6" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="317.8" font-size="12" fill="#a6a6a6" text-anchor="end">200</text>
+<line x1="52" y1="250.4" x2="612" y2="250.4" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="254.6" font-size="12" fill="#a6a6a6" text-anchor="end">300</text>
+<line x1="52" y1="187.2" x2="612" y2="187.2" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="191.4" font-size="12" fill="#a6a6a6" text-anchor="end">400</text>
+<line x1="52" y1="124" x2="612" y2="124" stroke="#262c36" stroke-width="1"/>
+<text x="45" y="128.2" font-size="12" fill="#a6a6a6" text-anchor="end">500</text>
+<line x1="52" y1="440" x2="612" y2="440" stroke="#4a515c" stroke-width="1"/>
+<line x1="74.4" y1="440" x2="74.4" y2="444" stroke="#4a515c" stroke-width="1"/>
+<text x="74.4" y="457" font-size="12" fill="#a6a6a6" text-anchor="middle">5 Nov</text>
+<line x1="152.8" y1="440" x2="152.8" y2="444" stroke="#4a515c" stroke-width="1"/>
+<text x="152.8" y="457" font-size="12" fill="#a6a6a6" text-anchor="middle">12 Nov</text>
+<line x1="231.2" y1="440" x2="231.2" y2="444" stroke="#4a515c" stroke-width="1"/>
+<text x="231.2" y="457" font-size="12" fill="#a6a6a6" text-anchor="middle">19 Nov</text>
+<line x1="309.6" y1="440" x2="309.6" y2="444" stroke="#4a515c" stroke-width="1"/>
+<text x="309.6" y="457" font-size="12" fill="#a6a6a6" text-anchor="middle">26 Nov</text>
+<line x1="388" y1="440" x2="388" y2="444" stroke="#4a515c" stroke-width="1"/>
+<text x="388" y="457" font-size="12" fill="#a6a6a6" text-anchor="middle">3 Dec</text>
+<line x1="466.4" y1="440" x2="466.4" y2="444" stroke="#4a515c" stroke-width="1"/>
+<text x="466.4" y="457" font-size="12" fill="#a6a6a6" text-anchor="middle">10 Dec</text>
+<line x1="544.8" y1="440" x2="544.8" y2="444" stroke="#4a515c" stroke-width="1"/>
+<text x="544.8" y="457" font-size="12" fill="#a6a6a6" text-anchor="middle">17 Dec</text>
+<text x="52" y="113" font-size="13.5" fill="#efefef" font-weight="600">Patches sown so far</text>
+<path d="M63.2 440L63.4 440L74.4 439.37L97 439.37L108 431.15L410.6 431.15L421.6 429.89L421.8 429.89L432.8 426.1L433 426.1L444 419.14L444.2 419.14L455.2 413.46L455.4 413.46L466.4 410.93L477.8 410.93L488.8 405.87L489 405.87L500 394.5L500.2 394.5L511.2 387.54L511.4 387.54L522.4 377.43L522.6 377.43L533.6 374.27L533.8 374.27L544.8 367.95L567.4 367.95L578.4 364.16L578.6 364.16L589.6 362.26L589.8 362.26L600.8 354.05L593.69 354.05L604.69 351.52L604.69 351.52" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+<path d="M63.2 440L63.4 440L74.4 439.37L74.6 439.37L85.6 437.47L97 437.47L108 434.94L141.8 434.94L152.8 433.05L164.2 433.05L175.2 432.42L175.4 432.42L186.4 429.89L186.6 429.89L197.6 427.99L410.6 427.99L421.6 424.83L433 424.83L444 414.72L444.2 414.72L455.2 409.03L455.4 409.03L466.4 406.5L477.8 406.5L488.8 396.39L489 396.39L500 386.28L500.2 386.28L511.2 381.22L511.4 381.22L522.4 374.27L522.6 374.27L533.6 369.85L533.8 369.85L544.8 366.06L578.6 366.06L589.6 365.42L589.8 365.42L600.8 362.26L593.69 362.26L604.69 359.1L604.69 359.1" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+<path d="M74.4 440L74.6 440L85.6 439.37L186.6 439.37L197.6 438.74L410.6 438.74L421.6 438.1L421.8 438.1L432.8 437.47L433 437.47L444 436.84L444.2 436.84L455.2 434.31L455.4 434.31L466.4 433.68L477.8 433.68L488.8 431.78L489 431.78L500 427.99L500.2 427.99L511.2 419.78L511.4 419.78L522.4 405.87L522.6 405.87L533.6 396.39L533.8 396.39L544.8 389.44L567.4 389.44L578.4 387.54L578.6 387.54L589.6 381.22L589.8 381.22L600.8 369.85L593.69 369.85L604.69 366.06L604.69 366.06" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+<path d="M96.8 440L97 440L108 438.1L108.2 438.1L119.2 435.58L119.4 435.58L130.4 432.42L130.6 432.42L141.6 431.78L141.8 431.78L152.8 425.46L186.6 425.46L197.6 423.57L399.4 423.57L410.4 422.94L410.6 422.94L421.6 415.35L421.8 415.35L432.8 406.5L433 406.5L444 391.97L444.2 391.97L455.2 385.65L455.4 385.65L466.4 379.33L477.8 379.33L488.8 362.9L489 362.9L500 343.3L500.2 343.3L511.2 327.5L511.4 327.5L522.4 310.44L522.6 310.44L533.6 301.59L533.8 301.59L544.8 289.58L567.4 289.58L578.4 284.53L578.6 284.53L589.6 269.36L589.8 269.36L600.8 256.72L593.69 256.72L604.69 256.09L604.69 256.09" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+<path d="M119.2 440L119.4 440L130.4 438.74L141.8 438.74L152.8 438.1L604.69 438.1" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+<path d="M421.6 440L421.8 440L432.8 438.74L433 438.74L444 436.21L444.2 436.21L455.2 434.94L455.4 434.94L466.4 434.31L477.8 434.31L488.8 429.89L489 429.89L500 425.46L500.2 425.46L511.2 424.83L511.4 424.83L522.4 423.57L522.6 423.57L533.6 422.94L533.8 422.94L544.8 422.3L567.4 422.3L578.4 421.67L578.6 421.67L589.6 417.88L589.8 417.88L600.8 413.46L593.69 413.46L604.69 412.82L604.69 412.82" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+<path d="M63.2 440L63.4 440L74.4 410.3L74.6 410.3L85.6 402.08L186.6 402.08L197.6 401.45L433 401.45L444 400.82L444.2 400.82L455.2 400.18L455.4 400.18L466.4 399.55L500.2 399.55L511.2 395.13L533.8 395.13L544.8 392.6L567.4 392.6L578.4 391.97L604.69 391.97" fill="none" stroke="#e76624" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="58.7" y="435.5" width="9" height="9" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M74.4 440L74.6 440L85.6 435.58L85.8 435.58L96.8 426.73L97 426.73L108 424.2L119.4 424.2L130.4 423.57L130.6 423.57L141.6 422.94L164.2 422.94L175.2 421.67L175.4 421.67L186.4 415.35L186.6 415.35L197.6 406.5L399.4 406.5L410.4 399.55L410.6 399.55L421.6 384.38L421.8 384.38L432.8 371.74L433 371.74L444 359.74L444.2 359.74L455.2 354.68L455.4 354.68L466.4 352.15L477.8 352.15L488.8 347.73L489 347.73L500 335.72L500.2 335.72L511.2 328.77L511.4 328.77L522.4 324.34L522.6 324.34L533.6 321.18L533.8 321.18L544.8 314.86L567.4 314.86L578.4 310.44L578.6 310.44L589.6 307.28L589.8 307.28L600.8 294.01L593.69 294.01L604.69 290.22L604.69 290.22" fill="none" stroke="#00a888" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74.4 433.5L80.9 440L74.4 446.5L67.9 440Z" fill="#00a888" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M85.6 440L85.8 440L96.8 434.94L97 434.94L108 346.46L108.2 346.46L119.2 335.72L119.4 335.72L130.4 314.23L130.6 314.23L141.6 302.22L141.8 302.22L152.8 299.06L164.2 299.06L175.2 297.17L175.4 297.17L186.4 285.79L186.6 285.79L197.6 276.31L399.4 276.31L410.4 263.04L410.6 263.04L421.6 249.77L421.8 249.77L432.8 239.66L433 239.66L444 216.9L444.2 216.9L455.2 211.22L455.4 211.22L466.4 208.69L477.8 208.69L488.8 204.26L489 204.26L500 185.94L500.2 185.94L511.2 178.98L511.4 178.98L522.4 172.03L522.6 172.03L533.6 166.34L533.8 166.34L544.8 162.55L567.4 162.55L578.4 159.39L578.6 159.39L589.6 149.28L589.8 149.28L600.8 144.22L604.69 144.22" fill="none" stroke="#338ced" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85.6" cy="440" r="5" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="626" cy="144.22" r="4.2" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<text x="636" y="148.22" font-size="12.5" fill="#efefef" font-weight="600">Elena 468</text>
+<text x="636" y="260.09" font-size="12.5" fill="#a6a6a6">Thordak 291</text>
+<path d="M626 284.76L631.46 290.22L626 295.68L620.54 290.22Z" fill="#00a888" stroke="#0d1117" stroke-width="1.6"/>
+<text x="636" y="294.22" font-size="12.5" fill="#efefef" font-weight="600">Aelindra 237</text>
+<text x="636" y="355.52" font-size="12.5" fill="#a6a6a6">Sylvaren 140</text>
+<text x="636" y="370.52" font-size="12.5" fill="#a6a6a6">Vaelith 128</text>
+<text x="636" y="385.52" font-size="12.5" fill="#a6a6a6">Morgath 117</text>
+<rect x="622.22" y="392.74" width="7.56" height="7.56" fill="#e76624" stroke="#0d1117" stroke-width="1.6"/>
+<text x="636" y="400.52" font-size="12.5" fill="#efefef" font-weight="600">Darian 76</text>
+<text x="636" y="416.82" font-size="12.5" fill="#a6a6a6">Grukha 43</text>
+<text x="636" y="442.1" font-size="12.5" fill="#a6a6a6">Dungar 3</text>
+<line x1="88.12" y1="440" x2="88.12" y2="231.44" stroke="#a6a6a6" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="94.12" y="235.44" font-size="12" fill="#efefef">Aelindra teaches Elena</text>
+</svg>

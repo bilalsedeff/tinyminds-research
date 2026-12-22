@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">How much does one seed fix?</title>
+<desc id="d">Two bar panels for four worlds of seed 7. Decisions: 1,101, 1,055, 940 and 1,006. Shelter: 52.3, 57.2, 69.6 and 78.7.</desc>
+<rect width="720" height="322" fill="#0d1117"/>
+<text x="16" y="28" font-size="18" fill="#efefef" font-weight="650">How much does one seed fix?</text>
+<text x="16" y="49.68" font-size="13" fill="#a6a6a6">Six pawns, 36 game hours, all from seed 7. The four worlds differ only in how a call to System 1 is awaited</text>
+<text x="16" y="66.84" font-size="13" fill="#a6a6a6">and keyed.</text>
+<text x="250" y="122" font-size="14" fill="#efefef" font-weight="600">Decisions</text>
+<rect x="250" y="142" width="155.98" height="20" fill="#338ced" rx="3"/>
+<text x="412.98" y="157" font-size="13.5" fill="#efefef" font-weight="600">1,101</text>
+<rect x="250" y="190" width="149.46" height="20" fill="#e76624" rx="3"/>
+<text x="406.46" y="205" font-size="13.5" fill="#efefef" font-weight="600">1,055</text>
+<rect x="250" y="238" width="133.17" height="20" fill="#e76624" rx="3"/>
+<text x="390.17" y="253" font-size="13.5" fill="#efefef" font-weight="600">940</text>
+<rect x="250" y="286" width="142.52" height="20" fill="#e76624" rx="3"/>
+<text x="399.52" y="301" font-size="13.5" fill="#efefef" font-weight="600">1,006</text>
+<text x="500" y="122" font-size="14" fill="#efefef" font-weight="600">Shelter level, of 100</text>
+<rect x="500" y="142" width="88.91" height="20" fill="#338ced" rx="3"/>
+<text x="595.91" y="157" font-size="13.5" fill="#efefef" font-weight="600">52.3</text>
+<rect x="500" y="190" width="97.24" height="20" fill="#e76624" rx="3"/>
+<text x="604.24" y="205" font-size="13.5" fill="#efefef" font-weight="600">57.2</text>
+<rect x="500" y="238" width="118.32" height="20" fill="#e76624" rx="3"/>
+<text x="625.32" y="253" font-size="13.5" fill="#efefef" font-weight="600">69.6</text>
+<rect x="500" y="286" width="133.79" height="20" fill="#e76624" rx="3"/>
+<text x="640.79" y="301" font-size="13.5" fill="#efefef" font-weight="600">78.7</text>
+<text x="238" y="157" font-size="13.5" fill="#efefef" text-anchor="end">As it is</text>
+<text x="238" y="205" font-size="13.5" fill="#efefef" text-anchor="end">Each call awaited once more</text>
+<text x="238" y="253" font-size="13.5" fill="#efefef" text-anchor="end">Draws keyed by the request</text>
+<text x="238" y="301" font-size="13.5" fill="#efefef" text-anchor="end">Keyed, and awaited once more</text>
+</svg>

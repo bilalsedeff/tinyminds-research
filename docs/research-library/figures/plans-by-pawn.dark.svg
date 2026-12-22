@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" width="720" height="424" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Is a plan worth keeping?</title>
+<desc id="d">Three groups of nine dots, one per pawn, with means and 95 percent intervals. Intentions completed −2.2 plus or minus 1.6, recoveries −0.6 plus or minus 0.3, futile acts −0.9 plus or minus 0.4.</desc>
+<rect width="720" height="424" fill="#0d1117"/>
+<text x="16" y="28" font-size="18" fill="#efefef" font-weight="650">Is a plan worth keeping?</text>
+<text x="16" y="49.68" font-size="13" fill="#a6a6a6">Living world to 22 December 2026, 9B model. By a coin half the plans are let go. Windows of 12 game hours:</text>
+<text x="16" y="66.84" font-size="13" fill="#a6a6a6">2,643 kept and 2,646 let go.</text>
+<text x="16" y="158" font-size="14" fill="#efefef" font-weight="600">Goals completed</text>
+<text x="16" y="175" font-size="12" fill="#a6a6a6">a window, kept less let go</text>
+<line x1="274.29" y1="134" x2="274.29" y2="184" stroke="#262c36" stroke-width="1"/>
+<text x="274.29" y="200" font-size="12" fill="#a6a6a6" text-anchor="middle">−6</text>
+<line x1="347.14" y1="134" x2="347.14" y2="184" stroke="#262c36" stroke-width="1"/>
+<text x="347.14" y="200" font-size="12" fill="#a6a6a6" text-anchor="middle">−3</text>
+<line x1="420" y1="134" x2="420" y2="184" stroke="#a6a6a6" stroke-width="1.4"/>
+<text x="420" y="200" font-size="12" fill="#a6a6a6" text-anchor="middle">0</text>
+<line x1="492.86" y1="134" x2="492.86" y2="184" stroke="#262c36" stroke-width="1"/>
+<text x="492.86" y="200" font-size="12" fill="#a6a6a6" text-anchor="middle">3</text>
+<line x1="565.71" y1="134" x2="565.71" y2="184" stroke="#262c36" stroke-width="1"/>
+<text x="565.71" y="200" font-size="12" fill="#a6a6a6" text-anchor="middle">6</text>
+<circle cx="314.02" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="436.81" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="325.76" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="395.78" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="334.45" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="314.83" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="335.08" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="427.33" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="419.44" cy="147" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="327.3" y1="169" x2="406.81" y2="169" stroke="#338ced" stroke-width="2.4"/>
+<line x1="327.3" y1="165" x2="327.3" y2="173" stroke="#338ced" stroke-width="2.4"/>
+<line x1="406.81" y1="165" x2="406.81" y2="173" stroke="#338ced" stroke-width="2.4"/>
+<path d="M367.06 161.72L374.34 169L367.06 176.28L359.78 169Z" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<text x="704" y="161" font-size="15" fill="#efefef" font-weight="650" text-anchor="end">−2.18</text>
+<text x="704" y="178" font-size="12" fill="#a6a6a6" text-anchor="end">± 1.64</text>
+<text x="16" y="248" font-size="14" fill="#efefef" font-weight="600">Recoveries after a failure</text>
+<text x="16" y="265" font-size="12" fill="#a6a6a6">a window, kept less let go</text>
+<line x1="274.29" y1="224" x2="274.29" y2="274" stroke="#262c36" stroke-width="1"/>
+<text x="274.29" y="290" font-size="12" fill="#a6a6a6" text-anchor="middle">−1.5</text>
+<line x1="347.14" y1="224" x2="347.14" y2="274" stroke="#262c36" stroke-width="1"/>
+<text x="347.14" y="290" font-size="12" fill="#a6a6a6" text-anchor="middle">−0.75</text>
+<line x1="420" y1="224" x2="420" y2="274" stroke="#a6a6a6" stroke-width="1.4"/>
+<text x="420" y="290" font-size="12" fill="#a6a6a6" text-anchor="middle">0</text>
+<line x1="492.86" y1="224" x2="492.86" y2="274" stroke="#262c36" stroke-width="1"/>
+<text x="492.86" y="290" font-size="12" fill="#a6a6a6" text-anchor="middle">0.75</text>
+<line x1="565.71" y1="224" x2="565.71" y2="274" stroke="#262c36" stroke-width="1"/>
+<text x="565.71" y="290" font-size="12" fill="#a6a6a6" text-anchor="middle">1.5</text>
+<circle cx="322.57" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="394.68" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="377.33" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="321.91" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="351.16" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="328.41" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="371.75" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="415.75" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="378.56" cy="237" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="336.72" y1="259" x2="388.2" y2="259" stroke="#338ced" stroke-width="2.4"/>
+<line x1="336.72" y1="255" x2="336.72" y2="263" stroke="#338ced" stroke-width="2.4"/>
+<line x1="388.2" y1="255" x2="388.2" y2="263" stroke="#338ced" stroke-width="2.4"/>
+<path d="M362.46 251.72L369.74 259L362.46 266.28L355.18 259Z" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<text x="704" y="251" font-size="15" fill="#efefef" font-weight="650" text-anchor="end">−0.59</text>
+<text x="704" y="268" font-size="12" fill="#a6a6a6" text-anchor="end">± 0.26</text>
+<text x="16" y="338" font-size="14" fill="#efefef" font-weight="600">Futile acts of the hands</text>
+<text x="16" y="355" font-size="12" fill="#a6a6a6">a window, kept less let go</text>
+<line x1="289.23" y1="314" x2="289.23" y2="364" stroke="#262c36" stroke-width="1"/>
+<text x="289.23" y="380" font-size="12" fill="#a6a6a6" text-anchor="middle">−2</text>
+<line x1="354.62" y1="314" x2="354.62" y2="364" stroke="#262c36" stroke-width="1"/>
+<text x="354.62" y="380" font-size="12" fill="#a6a6a6" text-anchor="middle">−1</text>
+<line x1="420" y1="314" x2="420" y2="364" stroke="#a6a6a6" stroke-width="1.4"/>
+<text x="420" y="380" font-size="12" fill="#a6a6a6" text-anchor="middle">0</text>
+<line x1="485.38" y1="314" x2="485.38" y2="364" stroke="#262c36" stroke-width="1"/>
+<text x="485.38" y="380" font-size="12" fill="#a6a6a6" text-anchor="middle">1</text>
+<line x1="550.77" y1="314" x2="550.77" y2="364" stroke="#262c36" stroke-width="1"/>
+<text x="550.77" y="380" font-size="12" fill="#a6a6a6" text-anchor="middle">2</text>
+<circle cx="378.91" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="397.36" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="375" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="290.98" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="354.51" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="316.04" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="370.39" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="385.46" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<circle cx="369.77" cy="327" r="3.6" fill="#8b949e" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="333.26" y1="349" x2="386.39" y2="349" stroke="#338ced" stroke-width="2.4"/>
+<line x1="333.26" y1="345" x2="333.26" y2="353" stroke="#338ced" stroke-width="2.4"/>
+<line x1="386.39" y1="345" x2="386.39" y2="353" stroke="#338ced" stroke-width="2.4"/>
+<path d="M359.83 341.72L367.11 349L359.83 356.28L352.55 349Z" fill="#338ced" stroke="#0d1117" stroke-width="1.6"/>
+<text x="704" y="341" font-size="15" fill="#efefef" font-weight="650" text-anchor="end">−0.92</text>
+<text x="704" y="358" font-size="12" fill="#a6a6a6" text-anchor="end">± 0.41</text>
+<text x="16" y="410" font-size="12" fill="#a6a6a6">Gray: the nine pawns. Blue: their mean with its 95 % interval over pawns.</text>
+</svg>

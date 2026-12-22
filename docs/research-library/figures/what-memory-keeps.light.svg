@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">What fills a pawn’s memory, and what comes back to it?</title>
+<desc id="d">Three stacked bars. Held: own conclusions 43 percent, what was said 40, gists 6, lived episodes 11. Recalled: 68, 19, 6 and 4, with 3 no longer in the store. Cited: 81, 13, 1 and 1, with 5 no longer in the store.</desc>
+<rect width="720" height="372" fill="#ffffff"/>
+<text x="16" y="28" font-size="18" fill="#191919" font-weight="650">What fills a pawn’s memory, and what comes back to it?</text>
+<text x="16" y="49.68" font-size="13" fill="#5c5c5c">Nine living pawns, copy of 9 December 2026. Shares of 4,500 memories held, of 42,504 lines recalled in the</text>
+<text x="16" y="66.84" font-size="13" fill="#5c5c5c">decisions kept, and of 4,651 cited.</text>
+<rect x="17" y="93" width="12" height="10" fill="#257de0" rx="2"/>
+<text x="37" y="102" font-size="13" fill="#191919">Own conclusions (reflection)</text>
+<rect x="233.28" y="93" width="12" height="10" fill="#f47230" rx="2"/>
+<text x="253.28" y="102" font-size="13" fill="#191919">What was said</text>
+<rect x="362.98" y="93" width="12" height="10" fill="#00a383" rx="2"/>
+<text x="382.98" y="102" font-size="13" fill="#191919">Gists made in sleep</text>
+<rect x="522.06" y="93" width="12" height="10" fill="#c98a00" rx="2"/>
+<text x="542.06" y="102" font-size="13" fill="#191919">Lived episodes</text>
+<rect x="17" y="113.8" width="12" height="10" fill="#8c8c8c" rx="2"/>
+<text x="37" y="122.8" font-size="13" fill="#191919">No longer in the store</text>
+<text x="16" y="170.3" font-size="13.5" fill="#191919" font-weight="600">Held in the store</text>
+<text x="704" y="170.3" font-size="12.5" fill="#5c5c5c" text-anchor="end">4,500 in all</text>
+<rect x="16" y="178.3" width="293.84" height="26" fill="#257de0" rx="2"/>
+<text x="162.92" y="220.3" font-size="12" fill="#191919" text-anchor="middle">43 %</text>
+<rect x="311.84" y="178.3" width="274.42" height="26" fill="#f47230" rx="2"/>
+<text x="449.05" y="220.3" font-size="12" fill="#191919" text-anchor="middle">40 %</text>
+<rect x="588.26" y="178.3" width="37.75" height="26" fill="#00a383" rx="2"/>
+<text x="607.14" y="220.3" font-size="12" fill="#191919" text-anchor="middle">6 %</text>
+<rect x="628.01" y="178.3" width="72.61" height="26" fill="#c98a00" rx="2"/>
+<text x="664.32" y="220.3" font-size="12" fill="#191919" text-anchor="middle">11 %</text>
+<text x="16" y="242.3" font-size="13.5" fill="#191919" font-weight="600">Recalled in a decision</text>
+<text x="704" y="242.3" font-size="12.5" fill="#5c5c5c" text-anchor="end">42,504 in all</text>
+<rect x="16" y="250.3" width="465.42" height="26" fill="#257de0" rx="2"/>
+<text x="248.71" y="292.3" font-size="12" fill="#191919" text-anchor="middle">68 %</text>
+<rect x="483.42" y="250.3" width="128.45" height="26" fill="#f47230" rx="2"/>
+<text x="547.65" y="292.3" font-size="12" fill="#191919" text-anchor="middle">19 %</text>
+<rect x="613.87" y="250.3" width="42.21" height="26" fill="#00a383" rx="2"/>
+<text x="634.98" y="292.3" font-size="12" fill="#191919" text-anchor="middle">6 %</text>
+<rect x="658.08" y="250.3" width="24.87" height="26" fill="#c98a00" rx="2"/>
+<text x="670.51" y="292.3" font-size="12" fill="#191919" text-anchor="middle">4 %</text>
+<rect x="684.95" y="250.3" width="16.83" height="26" fill="#8c8c8c" rx="2"/>
+<text x="16" y="314.3" font-size="13.5" fill="#191919" font-weight="600">Cited by the decision</text>
+<text x="704" y="314.3" font-size="12.5" fill="#5c5c5c" text-anchor="end">4,651 in all</text>
+<rect x="16" y="322.3" width="554.79" height="26" fill="#257de0" rx="2"/>
+<text x="293.4" y="364.3" font-size="12" fill="#191919" text-anchor="middle">81 %</text>
+<rect x="572.79" y="322.3" width="85.57" height="26" fill="#f47230" rx="2"/>
+<text x="615.58" y="364.3" font-size="12" fill="#191919" text-anchor="middle">13 %</text>
+<rect x="660.36" y="322.3" width="3.47" height="26" fill="#00a383" rx="2"/>
+<rect x="665.84" y="322.3" width="4.36" height="26" fill="#c98a00" rx="2"/>
+<rect x="672.2" y="322.3" width="29.8" height="26" fill="#8c8c8c" rx="2"/>
+<text x="687.1" y="364.3" font-size="12" fill="#191919" text-anchor="middle">5 %</text>
+</svg>
