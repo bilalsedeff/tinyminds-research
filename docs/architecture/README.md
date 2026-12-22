@@ -83,7 +83,7 @@ Topic: [perception](../research-library/topics/perception.md)
 
 The options of the moment are listed: what can be done here, with what the pawn perceives or remembers. System 1 states a preference over them. That preference is weighed with what each act has been worth to this pawn, with what imagination foresees of it, and with some exploration of the unfamiliar. Where a decision deserves it, System 2 reads the moment and may choose differently. What thinking has been worth is itself learned.
 
-A choice becomes an *intention*, which is carried on step by step without asking a model again. Events interrupt it by their importance, and a blow is met before everything else.
+A choice becomes an *intention*, which is carried on step by step without asking a model again. Events interrupt it by their importance, and a blow is met before every other event. Only a pawn already attacking or fleeing goes on with it.
 
 **What experience changes.** Learned values, the estimated worth of thinking, how long acts take.
 

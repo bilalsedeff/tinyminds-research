@@ -40,7 +40,7 @@ The day a mechanism was written is not the day a pawn first used it. It is the s
 | 2026-12-19 | [They live on what they sow, and do not know it](#they-live-on-what-they-sow) | natural observation | Working | First observed |
 | 2026-12-21 15:47 | [Sylvaren writes that fire needs dry air](#sylvaren-and-the-rain) | natural observation | Working | First end-to-end case |
 | 2026-12-22 | [A learner is compared with its frozen self](#learner-against-its-frozen-self) | controlled result | Working | First verified instance |
-| 2026-12-22 08:22 | [A blow is met at once](#a-blow-is-met-at-once) | engineering milestone | Working | First demonstrated in a controlled scene |
+| 2026-12-22 02:37 | [A blow cuts short what a mind was waiting for](#a-blow-is-met-at-once) | engineering milestone | Working | First demonstrated in a controlled scene |
 
 ## The events, one by one
 
@@ -667,13 +667,13 @@ Tables of what each act had come to were frozen on four earlier days and asked t
 
 <a id="a-blow-is-met-at-once"></a>
 
-### A blow is met at once
+### A blow cuts short what a mind was waiting for
 
 **22 December 2026** · engineering milestone · evidence: **Working** · *First demonstrated in a controlled scene*
 
-Elena had been struck by a friend and went on choosing what to say. From this day a blow ends whatever its victim’s mind is waiting for. What to do about it is still the victim’s own decision.
+Elena had been struck by a friend and went on choosing what to say. From this day a blow ends what its victim’s mind is waiting for, and a new decision is asked for. A pawn already attacking or fleeing goes on with that. What to do about the blow is still the victim’s own decision.
 
-**What it does not show.** Faster is not wiser. How pawns answer blows has not been read since.
+**What it does not show.** Faster is not wiser. Two natural blows were read that day: one fell on a pawn that was itself attacking, which went on for 120 seconds, and one on a sleeper, who chose to sleep on.
 
 <details>
 <summary>Who, what was given, numbers, other explanations</summary>
@@ -682,7 +682,7 @@ Elena had been struck by a friend and went on choosing what to say. From this da
 - **Where:** A controlled scene, then the living world.
 - **Given beforehand:** The interruption.
 - **Left to the pawn:** The answer to the blow.
-- **Numbers:** 23 ms to begin a new decision where it had taken 8,659.
+- **Numbers:** 23 ms to asking for a new decision where it had taken 8,659, in one that was thinking. Its new act began at 364 ms.
 - **Why it matters:** A body that is in danger should reach its mind.
 
 </details>

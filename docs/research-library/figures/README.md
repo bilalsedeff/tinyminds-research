@@ -315,12 +315,12 @@ Studies: [Who taught whom](../studies/2026-12/social-learning-of-skills.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./blow-and-reaction.dark.svg">
-  <img alt="Seven rows, one per state of the pawn, on a logarithmic time axis from 10 milliseconds to 10 seconds. Before: 3.5 to 8.7 seconds, except asleep at 50 milliseconds, and never when waiting on System 1. After: 17 to 61 milliseconds." src="./blow-and-reaction.light.svg" width="720">
+  <img alt="Seven rows, one per state of the pawn, on a logarithmic time axis from 10 milliseconds to 10 seconds. Before: 3.5 to 8.7 seconds, except asleep at 50 milliseconds, and in only one of ten when waiting on System 1. After: medians of 17 to 61 milliseconds, with tails up to 293." src="./blow-and-reaction.light.svg" width="720">
 </picture>
 
-**Reading.** Before the change a struck pawn first finished what its mind was waiting on, some 3.5 to 9 seconds. After it, the new decision was asked for within about 60 ms in every state.
+**Reading.** Before the change a struck pawn first finished what its mind was waiting on, some 3.5 to 9 seconds. After it, the median time to asking for a new decision was 17 to 61 ms, with a tail to 293 ms in one that was reflecting.
 
-**Limit.** The delays of the models are set by hand in these scenes. How fast a pawn really acts still depends on how long its models take. Asking sooner is no evidence of choosing better.
+**Limit.** This is the time to asking, not to acting. With delays set by hand, a new act began after some 350 to 450 ms, and after 5.4 seconds in a sleeper. A pawn already attacking or fleeing goes on with it, and is not shown. Asking sooner is no evidence of choosing better.
 
 Studies: [Struck, and still choosing what to say](../studies/2026-12/blow-and-reaction.md)
 

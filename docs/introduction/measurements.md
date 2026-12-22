@@ -46,14 +46,14 @@ Higher is better in every row. The ratio is the later value over the baseline.
 | The victim was | What it was doing ended, before | after | New act begun, before | after |
 | --- | ---: | ---: | ---: | ---: |
 | Waiting on System 2 | 3,527 | 2 / 8 | 9,100 / 9,838 | 364 / 623 |
-| Waiting on System 1 | never | 3 / 10 | kept its old choice | 348 / 865 |
+| Waiting on System 1 | one in ten | 3 / 10 | kept its old choice | 348 / 865 |
 | Reflecting | never | 4 / 7 | 3,924 / 4,552 | 398 / 955 |
 | At rest | 22 / 71 | 8 / 47 | 5,444 / 5,813 | 454 / 822 |
 | Asleep | 27 / 88 | 14 / 56 | 5,401 / 5,592 | 5,428 / 6,009 |
 
-Milliseconds; median / 95th percentile where both were recorded. Ten blows a state, with simulated models answering in 300 ms (System 1) and 5 s (System 2), 22 December 2026.
+Milliseconds; median / 95th percentile where both were recorded. Ten blows a state were planned. All were struck before the change; after it, eight of ten in those waiting on System 2. Simulated models answered in 300 ms (System 1) and 5 s (System 2), 22 December 2026. The new decision itself was asked for after 17 to 61 ms (medians by state).
 
-These are controlled scenes. Two blows have been read in the living world since, both on 22 December 2026. One struck a pawn that was itself fighting, which by the rule goes on with its own act. The other struck a sleeper, which decided within a second to sleep on. A sleeper still takes over five seconds to begin a new act. Faster is not wiser: how well pawns answer blows has not been measured. [Study](../research-library/studies/2026-12/blow-and-reaction.md)
+These are controlled scenes. Two blows have been read in the living world since, both on 22 December 2026. One struck a pawn that was itself fighting, which by the rule goes on with its own act, here for another 120 seconds. The other struck a sleeper, which decided within a second to sleep on. In the scenes a sleeper, spent as it was, still took over five seconds to begin a new act. Faster is not wiser: how well pawns answer blows has not been measured. [Study](../research-library/studies/2026-12/blow-and-reaction.md)
 
 ## 3. Models in the living world
 

@@ -166,7 +166,7 @@ None is answered. The [research guide](docs/introduction/research-guide.md) conn
 
 ## What has been found
 
-94 studies, 332 recorded measures and 29 figures. 53 of the studies are negative, mixed or unsettled.
+94 studies, 335 recorded measures and 29 figures. 53 of the studies are negative, mixed or unsettled.
 
 They come from one long-running world and from many short offline ones, and each says which.
 
@@ -242,7 +242,7 @@ Pawns speak in sentences, and underneath each sentence is an act of speech: a gr
   <img src="docs/assets/demonstrations/blow-and-reaction.gif" alt="One pawn swings an axe at another. The struck pawn flashes red on the same frame the weapon lands." width="62%">
 </p>
 
-<p align="center"><sub><b>A blow and its effect,</b> on one frame. A <i>controlled scene</i> with no mind involved. In the living world a blow ends whatever its victim was doing or thinking, and what to do about it is the victim's own decision.</sub></p>
+<p align="center"><sub><b>A blow and its effect,</b> on one frame. A <i>controlled scene</i> with no mind involved. In the living world a blow interrupts what its victim was doing or thinking, unless it is itself attacking or fleeing. What to do about it is the victim's own decision.</sub></p>
 
 Pawns have traded, given food (at times to one who was sick), taught skills, lied and quarrelled. They have formed no lasting groups, no shared customs and nothing that could be called an institution.
 

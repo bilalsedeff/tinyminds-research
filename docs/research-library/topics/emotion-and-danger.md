@@ -4,16 +4,16 @@
 
 ## Short answer
 
-By three routes of very different speed. Reflexes meet a body’s critical need with no thought. Fears, once formed, keep an act from being offered at all. Everything else waits for a decision, and until 22 December that could take long: in the living world a pawn struck by a friend first began the talk it had been choosing and turned to the blow 43 seconds later. In a controlled scene a thinking pawn now meets a blow in 23 milliseconds, where it took 8,659.
+By three routes of very different speed. Reflexes meet a body’s critical need with no thought. Fears, once formed, keep an act from being offered at all. Everything else waits for a decision, and until 22 December that could take long: in the living world a pawn struck by a friend first began the talk it had been choosing and turned to the blow 43 seconds later. In a controlled scene a pawn struck while it thinks now asks for a new decision after 23 milliseconds, where it took 8,659, and its new act begins after 364. One that is itself attacking or fleeing goes on with that first.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../figures/blow-and-reaction.dark.svg">
-  <img alt="Seven rows, one per state of the pawn, on a logarithmic time axis from 10 milliseconds to 10 seconds. Before: 3.5 to 8.7 seconds, except asleep at 50 milliseconds, and never when waiting on System 1. After: 17 to 61 milliseconds." src="../figures/blow-and-reaction.light.svg" width="720">
+  <img alt="Seven rows, one per state of the pawn, on a logarithmic time axis from 10 milliseconds to 10 seconds. Before: 3.5 to 8.7 seconds, except asleep at 50 milliseconds, and in only one of ten when waiting on System 1. After: medians of 17 to 61 milliseconds, with tails up to 293." src="../figures/blow-and-reaction.light.svg" width="720">
 </picture>
 
-**Reading.** Before the change a struck pawn first finished what its mind was waiting on, some 3.5 to 9 seconds. After it, the new decision was asked for within about 60 ms in every state.
+**Reading.** Before the change a struck pawn first finished what its mind was waiting on, some 3.5 to 9 seconds. After it, the median time to asking for a new decision was 17 to 61 ms, with a tail to 293 ms in one that was reflecting.
 
-**Limit.** The delays of the models are set by hand in these scenes. How fast a pawn really acts still depends on how long its models take. Asking sooner is no evidence of choosing better.
+**Limit.** This is the time to asking, not to acting. With delays set by hand, a new act began after some 350 to 450 ms, and after 5.4 seconds in a sleeper. A pawn already attacking or fleeing goes on with it, and is not shown. Asking sooner is no evidence of choosing better.
 
 ## How strong is the evidence?
 
@@ -40,7 +40,7 @@ By three routes of very different speed. Reflexes meet a body’s critical need 
 | --- | --- | --- | --- |
 | [Struck by whom? Only what the eyes said](../studies/2026-12/who-struck-it.md) | A pawn struck through a wall, or in its sleep, used to think less of its attacker without ever learning who it was. Now the harm waits for no eyes, and the grudge does. The first sleeper struck since then woke, knew only that it had been struck, and slept on. | Working | does not compare |
 | [How long should a blow take?](../studies/2026-12/how-long-a-blow-should-take.md) | A blow of a second kills within a minute or two at the harm set for a rare blow, and the engine holds two rules of harm that disagree. Reach decides whether running helps. | Not shown | ? uncertain |
-| [Struck, and still choosing what to say](../studies/2026-12/blow-and-reaction.md) | In the living world Elena, struck by a friend, first began the talk she had been choosing and decided about the blow 43 seconds later. Now a blow is met within a tenth of a second, whatever its victim was doing. | Working | ▲ benefit |
+| [Struck, and still choosing what to say](../studies/2026-12/blow-and-reaction.md) | In the living world Elena, struck by a friend, first began the talk she had been choosing and decided about the blow 43 seconds later. In controlled scenes the median time from a blow to asking for a new decision is now 17 to 61 milliseconds, by what the victim was at. An attack or a flight already under way goes on, and the new act comes only after the decision. | Working | ▲ benefit |
 | [The food probe: a calibration that failed](../studies/2026-12/food-probe.md) | The probe is not valid: most pawns were sick, had not seen one of the two foods or had learned no aversion when it was to begin. It was closed and its seeds are spent. | Not shown | ✕ invalid calibration |
 | [The death of Borin](../studies/2026-12/starvation-of-borin.md) | He stood among mushrooms that had made him sick, a hundred tiles from safe food, and no option on offer named fruit or wheat. His searches for food ended after a few legs each and were set aside. | Not shown | does not compare |
 | [Finding the food that sickened](../studies/2026-12/sickness-and-blame.md) | The rule found every recorded cause and left the staple foods below one half. Pawns were sickened by the same mushroom again all the same, mostly in meals they decided on. | Working | ◆ mixed |
