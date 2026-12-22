@@ -147,11 +147,10 @@ The page draws what the world holds and adds nothing for decoration. [More pictu
 ## How a mind and its world are joined
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/architecture/overview.dark.svg">
-    <img alt="A drawing of the parts of a mind. The world reaches the senses, which are put into words. Options are judged by a fast system, weighed in a choice and sometimes thought over by a slow one. One act goes back to the world, and its outcome feeds learning, the pawn's own store and sleep. An observer reads all of it and gives nothing back." src="docs/architecture/overview.light.svg" width="100%">
-  </picture>
+  <a href="docs/architecture/architecture-at-a-glance.webp"><img alt="The whole architecture on one page. A living physical world is perceived in part. Memory, beliefs and a personal world model bring to mind what bears on the moment. A fast system judges and a slow one deliberates where it is worth it. One act goes to the world, and what happened feeds learning, sleep and the skills a pawn makes itself. On the left is what a world starts with, on the right what may emerge, below what only the observer sees." src="docs/architecture/architecture-at-a-glance.webp" width="100%"></a>
 </p>
+
+<sub>Select the drawing for its full size. The gold arrows lead to what may emerge: some of it has been seen in part, and none of it is claimed as emergent.</sub>
 
 There is no global turn. Each pawn lives at its own pace, so one can sleep while another argues and a third walks. No model weights are trained while the world runs. What changes with experience is each pawn's own memories, beliefs, values, skills, fears and settings. [The architecture](docs/architecture/README.md) says what each part is for and which parts are models.
 

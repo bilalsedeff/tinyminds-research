@@ -11,6 +11,14 @@ What the parts of a TinyMinds world are for, what passes between them, and what 
   </picture>
 </p>
 
+The same in full, with the ideas from the literature that each part draws on:
+
+<p align="center">
+  <a href="./architecture-at-a-glance.webp"><img alt="The whole architecture on one page. A living physical world is perceived in part. Memory, beliefs and a personal world model bring to mind what bears on the moment. A fast system judges and a slow one deliberates where it is worth it. One act goes to the world, and what happened feeds learning, sleep and the skills a pawn makes itself. On the left is what a world starts with, on the right what may emerge, below what only the observer sees." src="./architecture-at-a-glance.webp" width="100%"></a>
+</p>
+
+What stands on the right may emerge. How far each has been seen is told below and in the [library](../research-library/README.md).
+
 Three boundaries carry the design:
 
 - **World and mind.** The world alone decides what is physically so. A mind receives words and returns a choice among acts that are possible.
