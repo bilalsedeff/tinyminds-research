@@ -31,11 +31,14 @@
 | [Talks and trades chosen](../../measures.md#count) | 158 | decisions | Descriptive |
 | [Of them, by a thought that wrote down why](../../measures.md#count) | 22 | decisions | Primary |
 | [Of these, talks that were told the reason](../../measures.md#count) | 0 | of 22 | Primary |
+| [Talks and trades with an aim, in the first four hours it was live](../../measures.md#count) | 5 | decisions | Descriptive |
+| [Of these, talks in which the aim can be heard in what was said](../../measures.md#count) | 3 | of 5 | Descriptive |
 
 ## What it does not show
 
-- That it is carried since is shown by tests. No such talk had been seen in the living world when this was written.
-- Whether talks go better for it is not known.
+- Five talks and trades of the first four hours are a first look. Three came to words and two did not. No aim is shown to have come about.
+- Whether those three aims came about was read by a person from what was said. The world itself first asked that of a finished talk later the same evening, so it asked it of none of these five. It asks only where the speaker has a rule about talk to read as well.
+- Whether talks go better for it is not known. The nine pawns share one world, so they are not nine repetitions.
 - No line is proved wrong by the old fault. The one that chose it was never told what the talk was for.
 
 ## What came of it

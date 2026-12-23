@@ -166,7 +166,7 @@ None is answered. The [research guide](docs/introduction/research-guide.md) conn
 
 ## What has been found
 
-94 studies, 335 recorded measures and 29 figures. 53 of the studies are negative, mixed or unsettled.
+94 studies, 337 recorded measures and 29 figures. 53 of the studies are negative, mixed or unsettled.
 
 They come from one long-running world and from many short offline ones, and each says which.
 

@@ -5,8 +5,8 @@ What was verified before a number was published here, how far that goes, and wha
 | How a number was checked | Measures |
 | --- | ---: |
 | Computed again from the tables it rests on | 24 |
-| Found again, word for word, in the project’s own record of the study | 311 |
-| **All published measures** | 335 |
+| Found again, word for word, in the project’s own record of the study | 313 |
+| **All published measures** | 337 |
 
 **Computed again** means that the number was worked out once more from a table of counts or sums that had been read from the kept records, and that the result agreed with what the study says.
 

@@ -35,7 +35,7 @@
 
 ## What came of it
 
-The words were repaired on 22 December: a rule of talk says when it holds and makes no claim that it worked. A credit read from the talk itself has been built and waits offline.
+The words were repaired on 22 December: a rule of talk says when it holds and makes no claim that it worked. Since the evening of 22 December a rule of talk is read by the talks it led to: once a talk, how it was taken and whether it did what it was for kept apart, and some talks held out by a coin, to compare with. That is right accounting, and shows no benefit yet.
 
 ## Corrections
 
