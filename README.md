@@ -25,7 +25,7 @@
 
 <p align="center"><sub>Elena talks to a companion while Grukha thinks about its shelter. The solid bubble was said aloud. The dashed one is a thought that only the observer can read. <i>Replay</i> of the living world, 22 December 2026.</sub></p>
 
-> This repository presents the research, observations and selected results of TinyMinds. The simulation source code and underlying world records are private.
+> This repository contains the studies, figures and selected observations of TinyMinds.
 
 ## What is TinyMinds?
 
@@ -271,7 +271,7 @@ Everything the observer sees and counts is read from the record. None of it ever
 - **One long-running world is one sample.** Nine pawns who share it are not nine independent observations.
 - **Offline worlds use very simple minds.** They test physics and stability, and say little about minds driven by models.
 - **Behaviour depends on the models used.** Results with one do not carry over to another.
-- **A reader cannot repeat a study from this repository.** The code and the records are private. [How the numbers were checked](docs/research-library/methods/how-the-numbers-were-checked.md) says what was verified, and what a reader can check.
+- **A page shows how a conclusion follows from its numbers.** It gives counts, shares and intervals, and not the record they were read from. [How the numbers were checked](docs/research-library/methods/how-the-numbers-were-checked.md) says what was verified before publication, and what a reader can check.
 
 A distinction we try to keep in every document: *implemented* does not mean *working*, *working* does not mean *helpful*, *helpful* does not mean *learned*, and *learned* does not mean *emergent*.
 
@@ -309,4 +309,6 @@ There is no associated paper or DOI yet. To cite this work:
 
 For a statement of the evidence, cite the edition of the [compendium](docs/research-library/compendium/README.md) and its date.
 
-No licence has been chosen. Until one is added, the texts, figures and pictures here may not be reused beyond what copyright law and GitHub's terms allow.
+**Reuse.** You may reuse original TinyMinds text, figures and images with credit to Bilal Sedef / TinyMinds and a link to the source. This holds for every edition of the compendium as well.
+
+Third-party material remains subject to its own terms. That is the works named in the references and in the research guide, and the fonts. The world art was generated with PixelLab, whose [terms](https://www.pixellab.ai/termsofservice) leave the pictures to their author and do not allow them to be used to train other models without PixelLab's permission.

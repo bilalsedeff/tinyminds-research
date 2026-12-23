@@ -23,12 +23,12 @@ Neither is a repetition. That a figure follows from its table does not show that
 - That a claim is no wider than its design: what was compared, on how many independent units, with what uncertainty, and what the page says it does not show.
 - That a source in the literature says what it is cited for. Most entries carry a DOI.
 
-## What a reader cannot check
+## What a page cannot show
 
-The program, the worlds and the raw records are private. No reader can repeat a study from this repository, and none is offered the records behind it. Where a page says that something was seen in the record, a reader has only our word and our counts for it.
+A page gives the counts, shares and intervals of a study, and not the record they were read from. Where it says that something was seen in the record, what stands behind it is the project’s own count. Repeating a study takes new worlds.
 
-Offline worlds repeat exactly for whoever holds the same version of the program and the same seed. The living world cannot be repeated by anyone. It is one history, driven by models whose answers vary, and it goes on.
+An offline world repeats exactly from the same version of the program and the same seed. The living world cannot be repeated by anyone. It is one history, driven by models whose answers vary, and it goes on.
 
-## What was left out
+## Two measures not given
 
-Studies of how the project is run, measures of what it costs, and whatever would describe the program itself. Two measures of studies shown here were left out for that reason: how much longer a request to a model became, and how the arms of an offline study agreed in what they cost. Neither bears on what those studies conclude.
+Two measures of studies shown here concern running cost and not the pawns, and are not given: how much longer a request to a model became, and how the arms of an offline study agreed in what they cost. Neither bears on what those studies conclude.

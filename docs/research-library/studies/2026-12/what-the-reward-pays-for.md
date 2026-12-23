@@ -68,7 +68,7 @@ It led to the trials of newness at the choice and of a faster fall of the counts
 
 ## Source
 
-The project’s own research record of 7 December 2026. The record and the world data behind it are private.
+The project’s own research record of 7 December 2026.
 
 ---
 

@@ -42,7 +42,7 @@ Since 10 December a word that points at its believer is not carried to another.
 
 ## Source
 
-The project’s own research record of 10 December 2026. The record and the world data behind it are private.
+The project’s own research record of 10 December 2026.
 
 ---
 

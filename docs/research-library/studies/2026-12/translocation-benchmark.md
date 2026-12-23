@@ -57,7 +57,7 @@ No calibration was recommended. The limit of the engine’s search was found thr
 
 ## Source
 
-The project’s own research record of 1 December 2026. The record and the world data behind it are private.
+The project’s own research record of 1 December 2026.
 
 ---
 

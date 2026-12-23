@@ -55,7 +55,7 @@ Within a day: searches that end only fed, a record of the food that sickens, and
 
 ## Source
 
-The project’s own research record of 1 December 2026. The record and the world data behind it are private.
+The project’s own research record of 1 December 2026.
 
 ---
 

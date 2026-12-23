@@ -46,7 +46,7 @@ It led to the claim record, an instrument that keeps every claim’s life. No mi
 
 ## Source
 
-The project’s own research record of 27 November 2026. The record and the world data behind it are private.
+The project’s own research record of 27 November 2026.
 
 ---
 

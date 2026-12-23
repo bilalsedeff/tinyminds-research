@@ -52,7 +52,7 @@ Kept, as the cleaner model of what an act is worth. No benefit is claimed.
 
 ## Source
 
-The project’s own research record of 7 November 2026. The record and the world data behind it are private.
+The project’s own research record of 7 November 2026.
 
 ---
 

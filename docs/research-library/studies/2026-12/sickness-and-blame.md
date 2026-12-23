@@ -57,7 +57,7 @@ It replaced a rule by which one old blame was a veto for ever, under which Grukh
 
 ## Source
 
-The project’s own research record of 1 December 2026. The record and the world data behind it are private.
+The project’s own research record of 1 December 2026.
 
 ---
 

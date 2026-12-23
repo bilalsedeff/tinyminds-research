@@ -33,12 +33,6 @@ Nothing tells them. What they are told contains no identifiers, coordinates or g
 ### What does a pawn know at birth?
 It has a name, a personality, a short origin story, and the innate acts. It understands our words for common things, such as "oak" or "wheat". It does not know where anything is, who anyone is, or what most acts will do.
 
-### Do pawns ever know more than they could have seen?
-In a few known cases, yes. Someone who strikes another learns from how much regard the blow really cost, which it cannot see. Walks are planned over ground the walker has not seen. We count these as gaps between our principle and today's world, and list them under [limitations](../../README.md#limitations). Two were closed on 22 December 2026. A pawn struck by someone it could not make out used to regard that attacker less all the same. Now it knows only that it was struck. And someone who watched another at work used to learn more than its eyes had given it. Now it learns only from what they did.
-
-### Can they unlearn a fear?
-An ordinary one, yes: each safe experience, their own or watched, weakens it. A fear marked lethal keeps blocking the act for good, even if it is mistaken.
-
 ### Can pawns be wrong?
 Yes, often. They hold outdated beliefs, trust false claims and draw wrong lessons. [One case](../../README.md#a-moment-in-the-world) is told on the front page. Being able to be wrong is a precondition for learning.
 
@@ -85,28 +79,13 @@ A game day takes four real hours. A year is 28 real days. Bodies and walks move 
 ### Is the world scripted?
 The physics is written by us, and so are the innate acts and the needs of the body. There are no quests, professions, prices or planned events.
 
-### Why do pawns build such small shelters?
-A roof needs walls on three sides, and the fourth has to stay open because there are no doors yet. What stands is a nook just big enough to sleep in.
-
-### Has the world run without a gap since it began?
-No. It began on 29 October 2026 and did not run on every day. It was paused from 17 November to 4 December. Figures over time draw a gap as a gap. Nobody steers the pawns while it runs.
-
 ## Research
 
 ### Is there a paper?
 No. There is a [compendium](../research-library/compendium/README.md) that sets out the state of the evidence, and a page for each published study.
 
-### Can I run TinyMinds or see its code?
-No. The simulation and its records are private. This repository holds the research about it.
-
 ### Can I check a result?
-In part. The aggregated numbers of a study are on its page, so its shares, differences and readings can be followed. The records behind them are not published. [How the numbers were checked](../research-library/methods/how-the-numbers-were-checked.md) says what was verified and how far that goes.
-
-### Is every study here?
-No. Studies of how the project is run are left out, and so are details of the program. What was left out changes no finding that is shown here.
-
-### Why publish results that show nothing?
-Because the alternative is to let readers assume that what is built also helps. We would rather know which parts carry their weight.
+Yes, as far as its page goes. Each study gives its counts, shares and intervals, so you can follow how its conclusion was drawn. [How the numbers were checked](../research-library/methods/how-the-numbers-were-checked.md) says what was verified before publication, and what a page cannot show by itself.
 
 ### May I use the texts and pictures?
-No licence has been chosen, so no permission is granted beyond the law and GitHub's terms. Ask the author.
+Yes. You may reuse original TinyMinds text, figures and images with credit to Bilal Sedef / TinyMinds and a link to the source. Third-party material remains subject to its own terms. [Citation and rights](../../README.md#citation-and-rights) says which that is.

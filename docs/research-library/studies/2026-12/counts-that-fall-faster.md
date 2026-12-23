@@ -51,7 +51,7 @@ The reward was not changed.
 
 ## Source
 
-The project’s own research record of 15 December 2026. The record and the world data behind it are private.
+The project’s own research record of 15 December 2026.
 
 ---
 

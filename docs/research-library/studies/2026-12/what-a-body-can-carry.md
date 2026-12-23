@@ -51,7 +51,7 @@ Adopted. The armful was bounded by the arm on 21 December.
 
 ## Source
 
-The project’s own research record of 21 December 2026. The record and the world data behind it are private.
+The project’s own research record of 21 December 2026.
 
 ---
 

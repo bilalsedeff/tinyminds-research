@@ -76,7 +76,7 @@ The cells are kept for the observer. Using them in a decision waits for its own 
 
 ## Source
 
-The project’s own research record of 22 December 2026. The record and the world data behind it are private.
+The project’s own research record of 22 December 2026.
 
 ---
 

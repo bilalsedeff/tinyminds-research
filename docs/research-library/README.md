@@ -66,4 +66,4 @@ What has been measured in this artificial world, how, and how much each finding 
 
 Most of what is here comes from one world with nine pawns, or from a handful of short offline ones, and each page says which. Every number was checked against the project’s own record of the study, and some were computed again. That guards against slips of copying. It does not repeat a study, and it does not make a small study large.
 
-This library is a selection. Studies of how the project is run are left out, as are details of the program, and the records behind the studies are private.
+The library holds the studies of the pawns and their world, with their figures and selected cases.

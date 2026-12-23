@@ -48,7 +48,7 @@ Live since 10 December. It also settled that the number of decisions is a cost a
 
 ## Source
 
-The project’s own research record of 10 December 2026. The record and the world data behind it are private.
+The project’s own research record of 10 December 2026.
 
 ---
 

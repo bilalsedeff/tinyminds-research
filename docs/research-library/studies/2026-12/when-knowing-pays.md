@@ -43,7 +43,7 @@ It shaped the search for a benchmark in which experience could matter.
 
 ## Source
 
-The project’s own research record of 1 December 2026. The record and the world data behind it are private.
+The project’s own research record of 1 December 2026.
 
 ---
 

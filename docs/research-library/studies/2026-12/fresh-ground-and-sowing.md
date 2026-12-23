@@ -66,7 +66,7 @@ The fresh ground came into the living world on 22 December for chunks not yet ma
 
 ## Source
 
-The project’s own research record of 22 December 2026. The record and the world data behind it are private.
+The project’s own research record of 22 December 2026.
 
 ---
 

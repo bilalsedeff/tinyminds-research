@@ -49,7 +49,7 @@ Adopted. A scan of everything a model is told became a standing test.
 
 ## Source
 
-The project’s own research record of 5 November 2026. The record and the world data behind it are private.
+The project’s own research record of 5 November 2026.
 
 ---
 

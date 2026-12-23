@@ -1,6 +1,6 @@
 # Architecture
 
-What the parts of a TinyMinds world are for, what passes between them, and what is known about each. It is a description of ideas and not of the program, whose code is private.
+What the parts of a TinyMinds world are for, what passes between them, and what is known about each. It describes the ideas and how they fit together.
 
 *Working* below means seen to operate. It does not mean shown to help.
 

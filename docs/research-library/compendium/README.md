@@ -6,7 +6,7 @@ The state of the project’s research in one document: aim, method, findings, ne
 
 **Version 3, Public Edition** · [Read it here](./v3/README.md) · [PDF](./v3/TinyMinds-Scientific-Research-Compendium-v3-Public-Edition.pdf)
 
-It covers the records up to 22 December 2026, 09:05 UTC, and was published on 22 December 2026. It is made from a fuller edition that is kept with the project. [What was left out and what was corrected](./v3/README.md#about-this-edition) stands at its beginning.
+It covers the records up to 22 December 2026, 09:05 UTC, and was published on 22 December 2026. [What was left out and what was corrected](./v3/README.md#about-this-edition) stands at its beginning.
 
 What was recorded later is in [the library](../README.md), which goes on. An edition is not rewritten. It says what was known on its day.
 
@@ -17,3 +17,5 @@ What was recorded later is in [the library](../README.md), which goes on. An edi
 > Bilal Sedef. *TinyMinds Scientific Research Compendium, Version 3, Public Edition*. 22 December 2026. https://github.com/bilalsedeff/tinyminds-research
 
 Cite the version and its date. Table numbers belong to their edition.
+
+The [permission to reuse](../../../README.md#citation-and-rights) on the front page holds for every edition.

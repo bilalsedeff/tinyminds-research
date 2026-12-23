@@ -49,7 +49,7 @@ It cleared the belief store and led to the fault in how beliefs of water were en
 
 ## Source
 
-The project’s own research record of 21 November 2026. The record and the world data behind it are private.
+The project’s own research record of 21 November 2026.
 
 ---
 

@@ -58,7 +58,7 @@ The search is offered in no world. Where others were seen is still believed.
 
 ## Source
 
-The project’s own research record of 11 November 2026. The record and the world data behind it are private.
+The project’s own research record of 11 November 2026.
 
 ---
 

@@ -57,7 +57,7 @@ It showed that the world puts too few bodies at stake to test whether knowledge 
 
 ## Source
 
-The project’s own research record of 22 December 2026. The record and the world data behind it are private.
+The project’s own research record of 22 December 2026.
 
 ---
 

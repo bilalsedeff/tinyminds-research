@@ -51,7 +51,7 @@ A rule is read in reflection beside its own record, and a pawn may doubt an old 
 
 ## Source
 
-The project’s own research record of 19 December 2026. The record and the world data behind it are private.
+The project’s own research record of 19 December 2026.
 
 ---
 

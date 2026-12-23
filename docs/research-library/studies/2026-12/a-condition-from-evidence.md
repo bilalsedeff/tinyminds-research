@@ -72,7 +72,7 @@ The prototype was kept as research. Whether it is built is a decision of its own
 
 ## Source
 
-The project’s own research record of 21 December 2026. The record and the world data behind it are private.
+The project’s own research record of 21 December 2026.
 
 ---
 

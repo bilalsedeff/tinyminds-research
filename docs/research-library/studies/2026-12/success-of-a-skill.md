@@ -54,7 +54,7 @@ Since 8 December a run succeeds only by what its acts brought. Morgath’s skill
 
 ## Source
 
-The project’s own research record of 6 December 2026. The record and the world data behind it are private.
+The project’s own research record of 6 December 2026.
 
 ---
 

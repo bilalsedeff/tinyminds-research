@@ -68,7 +68,7 @@ It turned the project from building toward validating what is built.
 
 ## Source
 
-The project’s own research record of 27 November 2026. The record and the world data behind it are private.
+The project’s own research record of 27 November 2026.
 
 ---
 

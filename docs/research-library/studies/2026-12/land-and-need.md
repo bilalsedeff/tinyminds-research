@@ -54,7 +54,7 @@ It explained why benchmark worlds had to be made so sparse, and why the ladder s
 
 ## Source
 
-The project’s own research record of 1 December 2026. The record and the world data behind it are private.
+The project’s own research record of 1 December 2026.
 
 ---
 

@@ -47,7 +47,7 @@ Eating, drinking and rest are since imagined before they are chosen, so that the
 
 ## Source
 
-The project’s own research record of 5 November 2026. The record and the world data behind it are private.
+The project’s own research record of 5 November 2026.
 
 ---
 

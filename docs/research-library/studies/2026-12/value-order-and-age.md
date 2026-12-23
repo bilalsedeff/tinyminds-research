@@ -54,7 +54,7 @@ It explained an earlier reading (27 % right) that had been taken for a fault of 
 
 ## Source
 
-The project’s own research record of 20 December 2026. The record and the world data behind it are private.
+The project’s own research record of 20 December 2026.
 
 ---
 

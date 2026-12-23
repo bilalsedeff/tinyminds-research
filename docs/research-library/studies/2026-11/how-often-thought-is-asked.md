@@ -46,7 +46,7 @@ The worth of thought is kept for each System 2 model by itself.
 
 ## Source
 
-The project’s own research record of 7 November 2026. The record and the world data behind it are private.
+The project’s own research record of 7 November 2026.
 
 ---
 

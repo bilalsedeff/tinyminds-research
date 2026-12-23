@@ -60,7 +60,7 @@ Live since 6 December, alone, with its own observation window.
 
 ## Source
 
-The project’s own research record of 8 December 2026. The record and the world data behind it are private.
+The project’s own research record of 8 December 2026.
 
 ---
 

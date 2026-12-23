@@ -61,7 +61,7 @@ It is not live. In the living world a thing put down still goes to the ground un
 
 ## Source
 
-The project’s own research record of 22 December 2026. The record and the world data behind it are private.
+The project’s own research record of 22 December 2026.
 
 ---
 

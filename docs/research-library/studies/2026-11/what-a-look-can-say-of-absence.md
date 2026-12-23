@@ -46,7 +46,7 @@ No change was needed to the rule.
 
 ## Source
 
-The project’s own research record of 23 November 2026. The record and the world data behind it are private.
+The project’s own research record of 23 November 2026.
 
 ---
 

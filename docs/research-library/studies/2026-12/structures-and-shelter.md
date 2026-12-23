@@ -51,7 +51,7 @@ Four readings of delayed credit were tried on invented cases. None was right in 
 
 ## Source
 
-The project’s own research record of 19 December 2026. The record and the world data behind it are private.
+The project’s own research record of 19 December 2026.
 
 ---
 

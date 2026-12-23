@@ -51,7 +51,7 @@ Kept, because minds that a life can change are an aim of the project, and not fo
 
 ## Source
 
-The project’s own research record of 21 November 2026. The record and the world data behind it are private.
+The project’s own research record of 21 November 2026.
 
 ---
 

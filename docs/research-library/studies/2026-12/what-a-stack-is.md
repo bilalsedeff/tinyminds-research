@@ -47,7 +47,7 @@ The ending of futile runs came into the living world. Putting down a share at on
 
 ## Source
 
-The project’s own research record of 21 December 2026. The record and the world data behind it are private.
+The project’s own research record of 21 December 2026.
 
 ---
 

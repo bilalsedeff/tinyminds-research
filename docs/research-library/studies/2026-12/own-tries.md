@@ -65,7 +65,7 @@ Since 19 December every deliberation that has such words is shown them.
 
 ## Source
 
-The project’s own research record of 18 December 2026. The record and the world data behind it are private.
+The project’s own research record of 18 December 2026.
 
 ---
 

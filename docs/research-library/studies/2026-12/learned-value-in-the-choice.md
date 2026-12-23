@@ -57,7 +57,7 @@ No change. Giving the learned worth more weight would not have told futile acts 
 
 ## Source
 
-The project’s own research record of 19 December 2026. The record and the world data behind it are private.
+The project’s own research record of 19 December 2026.
 
 ---
 

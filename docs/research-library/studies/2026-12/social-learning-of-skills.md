@@ -82,7 +82,7 @@ None. It is the base from which a study of cumulative culture would start.
 
 ## Source
 
-The project’s own research record of 22 December 2026. The record and the world data behind it are private.
+The project’s own research record of 22 December 2026.
 
 ---
 

@@ -61,7 +61,7 @@ Memories now say in words where they come from, and conclusions can be weighed a
 
 ## Source
 
-The project’s own research record of 11 December 2026. The record and the world data behind it are private.
+The project’s own research record of 11 December 2026.
 
 ---
 

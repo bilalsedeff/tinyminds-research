@@ -49,7 +49,7 @@ Kept as a research question: which distinctions should a mind make by itself?
 
 ## Source
 
-The project’s own research record of 19 December 2026. The record and the world data behind it are private.
+The project’s own research record of 19 December 2026.
 
 ---
 

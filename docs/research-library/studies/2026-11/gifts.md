@@ -51,7 +51,7 @@ Adopted. The living world records gifts daily.
 
 ## Source
 
-The project’s own research record of 10 November 2026. The record and the world data behind it are private.
+The project’s own research record of 10 November 2026.
 
 ---
 

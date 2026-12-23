@@ -45,7 +45,7 @@ The dream was left as it is.
 
 ## Source
 
-The project’s own research record of 9 December 2026. The record and the world data behind it are private.
+The project’s own research record of 9 December 2026.
 
 ---
 

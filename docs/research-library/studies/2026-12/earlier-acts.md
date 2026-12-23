@@ -62,7 +62,7 @@ None. Credit for an act whose worth comes later stays an open question.
 
 ## Source
 
-The project’s own research record of 20 December 2026. The record and the world data behind it are private.
+The project’s own research record of 20 December 2026.
 
 ---
 

@@ -56,7 +56,7 @@ A thing held in the hand takes no fire since 10 December. That a living plant bu
 
 ## Source
 
-The project’s own research record of 15 November 2026. The record and the world data behind it are private.
+The project’s own research record of 15 November 2026.
 
 ---
 

@@ -46,7 +46,7 @@ A drift taken by its evidence was tried and not adopted: it would offer the righ
 
 ## Source
 
-The project’s own research record of 6 December 2026. The record and the world data behind it are private.
+The project’s own research record of 6 December 2026.
 
 ---
 

@@ -58,7 +58,7 @@ It turned attention to futile work, the longest thread of December.
 
 ## Source
 
-The project’s own research record of 22 December 2026. The record and the world data behind it are private.
+The project’s own research record of 22 December 2026.
 
 ---
 

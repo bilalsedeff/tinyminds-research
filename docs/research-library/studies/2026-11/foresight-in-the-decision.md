@@ -53,7 +53,7 @@ Adopted. A first version that raised futile acts in every world was not.
 
 ## Source
 
-The project’s own research record of 1 November 2026. The record and the world data behind it are private.
+The project’s own research record of 1 November 2026.
 
 ---
 

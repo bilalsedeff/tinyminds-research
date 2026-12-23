@@ -63,7 +63,7 @@ The conventions of 12 November: the world is the unit, pairing only with a measu
 
 ## Source
 
-The project’s own research record of 11 November 2026. The record and the world data behind it are private.
+The project’s own research record of 11 November 2026.
 
 ---
 

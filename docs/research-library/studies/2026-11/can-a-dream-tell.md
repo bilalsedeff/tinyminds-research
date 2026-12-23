@@ -50,7 +50,7 @@ The new estimator has judged every revision since 10 November, on twice the mome
 
 ## Source
 
-The project’s own research record of 11 November 2026. The record and the world data behind it are private.
+The project’s own research record of 11 November 2026.
 
 ---
 

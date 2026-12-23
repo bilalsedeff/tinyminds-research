@@ -47,7 +47,7 @@ Nothing was changed. The findings stand as open tasks.
 
 ## Source
 
-The project’s own research record of 11 December 2026. The record and the world data behind it are private.
+The project’s own research record of 11 December 2026.
 
 ---
 

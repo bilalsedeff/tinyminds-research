@@ -52,7 +52,7 @@ Live since the evening of 22 December. Every act of talk stays open, and no code
 
 ## Source
 
-The project’s own research record of 22 December 2026. The record and the world data behind it are private.
+The project’s own research record of 22 December 2026.
 
 ---
 
