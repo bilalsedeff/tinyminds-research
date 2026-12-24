@@ -61,6 +61,9 @@ Since 19 December every deliberation that has such words is shown them.
 
 - [What deliberation by a language model adds to a decision](./worth-of-thought.md)
 - [Rules and conclusions held against what followed](./conclusions-and-rules-weighed.md)
+- [What a pawn does after an act that came to nothing](./after-an-empty-act.md)
+- [Telling System 1 what its last acts came to](./the-result-in-the-request.md)
+- [A pawn’s own goal and the acts that came to nothing](./the-goal-and-the-empty-act.md)
 - [Case: Sylvaren and the rain](../../cases/sylvaren-and-the-rain.md)
 
 ## Source

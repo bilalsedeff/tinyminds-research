@@ -4,6 +4,8 @@ Statements this project made and later withdrew or narrowed. The first wording s
 
 | Study | Was said | Now read as |
 | --- | --- | --- |
+| [What a pawn does after an act that came to nothing](./2026-12/after-an-empty-act.md) | 203 moments | 202 moments, one of them counted twice |
+| [What a pawn does after an act that came to nothing](./2026-12/after-an-empty-act.md) | The name in the list of recent acts is the root of the repeats. | The result is what is missing. Taking the list away did not lower the share of empty acts. |
 | [What deliberation by a language model adds to a decision](./2026-12/worth-of-thought.md) | On 7 November: +0.06 for thought where deserved, and −0.11 ± 0.04 just below the bar. | Both came of a few dozen decisions. On the larger record both are near nought. |
 | [Who taught whom](./2026-12/social-learning-of-skills.md) | Fires that never happened were taught to others. | The false fires were learned by those whose hands made them and by those who watched. None passed by a lesson. |
 | [How expectation and reward change with age](./2026-12/learning-curves.md) | Offline, expectations explain more with age. | They do worse than a constant at every age read, before and after the change. The change narrowed the gap. |

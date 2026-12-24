@@ -53,7 +53,7 @@ Higher is better in every row. The ratio is the later value over the baseline.
 
 Milliseconds; median / 95th percentile where both were recorded. Ten blows a state were planned. All were struck before the change; after it, eight of ten in those waiting on System 2. Simulated models answered in 300 ms (System 1) and 5 s (System 2), 22 December 2026. The new decision itself was asked for after 17 to 61 ms (medians by state).
 
-These are controlled scenes. Two blows have been read in the living world since, both on 22 December 2026. One struck a pawn that was itself fighting, which by the rule goes on with its own act, here for another 120 seconds. The other struck a sleeper, which decided within a second to sleep on. In the scenes a sleeper, spent as it was, still took over five seconds to begin a new act. Faster is not wiser: how well pawns answer blows has not been measured. [Study](../research-library/studies/2026-12/blow-and-reaction.md)
+These are controlled scenes. Two blows have been read in the living world since, both on 22 December 2026. One struck a pawn that was itself fighting, which by the rule of that day went on with its own act, here for another 120 seconds. Since 23 December an attack ends too. The other struck a sleeper, which decided within a second to sleep on. In the scenes a sleeper, spent as it was, still took over five seconds to begin a new act. Faster is not wiser: how well pawns answer blows has not been measured. [Study](../research-library/studies/2026-12/blow-and-reaction.md)
 
 ## 3. Models in the living world
 

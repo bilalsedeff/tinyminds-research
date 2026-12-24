@@ -2,7 +2,7 @@
 
 What has been measured in this artificial world, how, and how much each finding can carry. Results that showed nothing, did harm or turned out wrong stand beside the rest.
 
-94 studies, 337 recorded measures and 29 figures. 53 of the studies are negative, mixed or unsettled.
+97 studies, 353 recorded measures and 29 figures. 54 of the studies are negative, mixed or unsettled.
 
 [Topics](./topics/README.md) · [Studies](./studies/README.md) · [Figures](./figures/README.md) · [Cases](./cases/README.md) · [Milestones](./milestones.md) · [Compendium](./compendium/README.md) · [Methods](./methods/README.md)
 
@@ -38,8 +38,8 @@ What has been measured in this artificial world, how, and how much each finding 
 | --- | --- | ---: |
 | [**The world and its bodies**](./topics/world-and-body.md) | Does the physics of land, weather, food and warmth give a life something to live for and against? | 24 |
 | [**Perception**](./topics/perception.md) | Does a pawn know only what it could have seen, heard or felt, and does it read its own failures to see rightly? | 10 |
-| [**Two systems of thought**](./topics/two-systems.md) | When is it worth asking the larger model, and what should it be told? | 14 |
-| [**Reward and the choice of acts**](./topics/reward-and-action.md) | What are pawns paid for, and does that lead them to act well? | 16 |
+| [**Two systems of thought**](./topics/two-systems.md) | When is it worth asking the larger model, and what should it be told? | 17 |
+| [**Reward and the choice of acts**](./topics/reward-and-action.md) | What are pawns paid for, and does that lead them to act well? | 19 |
 | [**Memory and belief**](./topics/memory-and-belief.md) | What does a pawn keep of its life, what comes back to it, and is what it believes true? | 15 |
 | [**Imagination and learned predictions**](./topics/mental-simulation.md) | Can a pawn foresee what its acts will bring, and can that foresight be learned? | 11 |
 | [**Skills and work**](./topics/skills-and-work.md) | Do pawns turn what worked into skills, and does their work serve a purpose they have? | 19 |

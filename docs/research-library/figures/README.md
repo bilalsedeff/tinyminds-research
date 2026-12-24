@@ -320,7 +320,7 @@ Studies: [Who taught whom](../studies/2026-12/social-learning-of-skills.md)
 
 **Reading.** Before the change a struck pawn first finished what its mind was waiting on, some 3.5 to 9 seconds. After it, the median time to asking for a new decision was 17 to 61 ms, with a tail to 293 ms in one that was reflecting.
 
-**Limit.** This is the time to asking, not to acting. With delays set by hand, a new act began after some 350 to 450 ms, and after 5.4 seconds in a sleeper. A pawn already attacking or fleeing goes on with it, and is not shown. Asking sooner is no evidence of choosing better.
+**Limit.** This is the time to asking, not to acting. With delays set by hand, a new act began after some 350 to 450 ms, and after 5.4 seconds in a sleeper. A pawn already attacking or fleeing went on with it that day, and is not shown. Since 23 December an attack ends too. Asking sooner is no evidence of choosing better.
 
 Studies: [Struck, and still choosing what to say](../studies/2026-12/blow-and-reaction.md)
 

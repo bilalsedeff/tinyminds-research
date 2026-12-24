@@ -8,7 +8,7 @@
 | --- | --- |
 | Evidence | **Working** · ◆ mixed |
 | Obtained by | Live observation |
-| Standing today | In the living world |
+| Standing today | Changed since |
 | Period | 2026-11-04 to 2026-11-15 |
 | World | The living world. |
 | Minds | System 1: jev-1.13.0. System 2: a local 9B model (qwen3.5-9b). |
@@ -38,7 +38,7 @@
 
 ## What came of it
 
-A thing held in the hand takes no fire since 10 December. That a living plant burns from a rub was left as found.
+A thing held in the hand takes no fire since 10 December. That a living plant burns from a rub was left as found, and ended on 23 December, when a rub came to ask for two dry pieces to bear down on.
 
 ## Corrections
 

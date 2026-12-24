@@ -113,7 +113,7 @@ Acts of the hands that came to nothing, over all acts of the hands.
 - **Direction:** lower is better
 - **May be combined:** Within a world, then over worlds.
 - **Beware:** Before 29 October 2026 a miss counted as practice, and before 8 December a skill could count “nothing” as its success. Shares across those dates are different measures.
-- **Used in:** [Practice only for real work](./studies/2026-10/practice-for-real-work.md), [What an act is foreseen to earn, weighed in the decision](./studies/2026-11/foresight-in-the-decision.md), [Faster meals, richer food](./studies/2026-11/pace-of-food.md), [What the pawns do with their time](./studies/2026-12/use-of-time.md)
+- **Used in:** [Practice only for real work](./studies/2026-10/practice-for-real-work.md), [What an act is foreseen to earn, weighed in the decision](./studies/2026-11/foresight-in-the-decision.md), [Faster meals, richer food](./studies/2026-11/pace-of-food.md), [What the pawns do with their time](./studies/2026-12/use-of-time.md), [What a pawn does after an act that came to nothing](./studies/2026-12/after-an-empty-act.md)
 
 <a id="futile-repeat-share"></a>
 
@@ -124,7 +124,7 @@ Acts of the hands that had come to nothing before on that very thing with nothin
 - **Direction:** lower is better
 - **May be combined:** Within a world, then over worlds.
 - **Beware:** Narrower than futile acts: a first failure is not a repeat.
-- **Used in:** [Paying one over the count instead of one over its square root](./studies/2026-12/counts-that-fall-faster.md), [Paying for novelty at the choice instead of in the reward](./studies/2026-12/novelty-at-the-choice.md)
+- **Used in:** [Paying one over the count instead of one over its square root](./studies/2026-12/counts-that-fall-faster.md), [Paying for novelty at the choice instead of in the reward](./studies/2026-12/novelty-at-the-choice.md), [What a pawn does after an act that came to nothing](./studies/2026-12/after-an-empty-act.md)
 
 <a id="futile-repeats"></a>
 
@@ -156,7 +156,7 @@ Acts, or runs of a skill, counted as a success by the rule of that day.
 - **Direction:** neither
 - **May be combined:** Counts of one period only.
 - **Beware:** Success is the engine’s verdict on an act or a skill’s own end condition. It is not a benefit to the body.
-- **Used in:** [Skills made in sleep from what kept working](./studies/2026-11/skills-from-what-worked.md), [Can a condition be learned from a pawn’s own record?](./studies/2026-12/a-condition-from-evidence.md), [One decision, sixteen acts](./studies/2026-12/runs-without-a-choice.md)
+- **Used in:** [Skills made in sleep from what kept working](./studies/2026-11/skills-from-what-worked.md), [Can a condition be learned from a pawn’s own record?](./studies/2026-12/a-condition-from-evidence.md), [One decision, sixteen acts](./studies/2026-12/runs-without-a-choice.md), [What a pawn does after an act that came to nothing](./studies/2026-12/after-an-empty-act.md)
 
 <a id="attack-and-hit"></a>
 
@@ -509,6 +509,17 @@ Deliberations that ended in one kind of choice over all in the arm, or a differe
 - **Beware:** A change of a choice is not a change of a life.
 - **Used in:** [The food probe: a calibration that failed](./studies/2026-12/food-probe.md), [Telling System 2 what its pawn’s own tries came to](./studies/2026-12/own-tries.md)
 
+<a id="instinct-share"></a>
+
+### Preference of the quick mind
+
+The part of System 1’s answer that it gives to an option or a group of options, of a hundred, before the policy weighs what was learned and draws.
+
+- **Direction:** neither
+- **May be combined:** Summed over the options of a kind in one moment, then a mean over moments, or over a pawn’s moments and then over pawns. The two are named.
+- **Beware:** It is what the mind leans to, not what the pawn does: the draw also reads learned value, foresight and fear.
+- **Used in:** [A pawn’s own goal and the acts that came to nothing](./studies/2026-12/the-goal-and-the-empty-act.md), [Telling System 1 what its last acts came to](./studies/2026-12/the-result-in-the-request.md)
+
 <a id="choice-count"></a>
 
 ### Times chosen
@@ -655,7 +666,7 @@ A part over a whole, both named in the row.
 
 - **Direction:** neither
 - **May be combined:** From sums, never as a mean of shares.
-- **Used in:** [One body, one energy](./studies/2026-11/one-body-one-energy.md), [A map that stays usable](./studies/2026-11/a-field-is-one-place.md), [Carrying on, weighed fairly](./studies/2026-11/carrying-on.md), [Why System 2 is seldom asked](./studies/2026-11/how-often-thought-is-asked.md), [What a good is worth to its holder](./studies/2026-11/worth-of-goods.md), [Coming back to sleep where one has slept](./studies/2026-11/a-home.md), [Why they seldom meet, and three things tried](./studies/2026-11/why-they-seldom-meet.md), [How much food the land bears](./studies/2026-12/land-and-need.md), [Where the inner loop loses its signal](./studies/2026-12/where-the-inner-loop-loses-its-signal.md), [Memory replayed under other rules](./studies/2026-12/memory-variants.md), [How much does what was learned weigh in a choice?](./studies/2026-12/learned-value-in-the-choice.md), [Whose earlier act is this?](./studies/2026-12/earlier-acts.md), [Who taught whom](./studies/2026-12/social-learning-of-skills.md), [The living world, day by day](./studies/2026-12/the-living-world-in-days.md), [Learning by watching, from what the watcher could see](./studies/2026-12/what-an-onlooker-sees.md)
+- **Used in:** [One body, one energy](./studies/2026-11/one-body-one-energy.md), [A map that stays usable](./studies/2026-11/a-field-is-one-place.md), [Carrying on, weighed fairly](./studies/2026-11/carrying-on.md), [Why System 2 is seldom asked](./studies/2026-11/how-often-thought-is-asked.md), [What a good is worth to its holder](./studies/2026-11/worth-of-goods.md), [Coming back to sleep where one has slept](./studies/2026-11/a-home.md), [Why they seldom meet, and three things tried](./studies/2026-11/why-they-seldom-meet.md), [How much food the land bears](./studies/2026-12/land-and-need.md), [Where the inner loop loses its signal](./studies/2026-12/where-the-inner-loop-loses-its-signal.md), [Memory replayed under other rules](./studies/2026-12/memory-variants.md), [How much does what was learned weigh in a choice?](./studies/2026-12/learned-value-in-the-choice.md), [Whose earlier act is this?](./studies/2026-12/earlier-acts.md), [Who taught whom](./studies/2026-12/social-learning-of-skills.md), [The living world, day by day](./studies/2026-12/the-living-world-in-days.md), [Learning by watching, from what the watcher could see](./studies/2026-12/what-an-onlooker-sees.md), [What a pawn does after an act that came to nothing](./studies/2026-12/after-an-empty-act.md), [Telling System 1 what its last acts came to](./studies/2026-12/the-result-in-the-request.md)
 
 <a id="ratio"></a>
 
@@ -665,7 +676,7 @@ One quantity over another.
 
 - **Direction:** neither
 - **May be combined:** Not averaged.
-- **Used in:** [How much food the land bears](./studies/2026-12/land-and-need.md)
+- **Used in:** [How much food the land bears](./studies/2026-12/land-and-need.md), [What a pawn does after an act that came to nothing](./studies/2026-12/after-an-empty-act.md)
 
 <a id="pass-rate"></a>
 

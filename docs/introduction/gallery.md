@@ -29,7 +29,7 @@ Select a picture for its full size.
 <td><a href="../assets/screenshots/night-over-the-lake.webp"><img src="../assets/screenshots/night-over-the-lake.webp" alt="The lake at night, with Thordak near some walls." width="100%"></a><br><b>Night.</b> The dimming is for the viewer. Pawns see less by the world's own reckoning of light. <i>Replay.</i></td>
 </tr>
 <tr>
-<td><a href="../assets/screenshots/roofed-shelter.webp"><img src="../assets/screenshots/roofed-shelter.webp" alt="A small roofed nook next to an oak." width="100%"></a><br><b>A shelter.</b> A see-through roof between walls. Grey hatching marks walls whose material was not recorded. <i>Replay.</i></td>
+<td><a href="../assets/screenshots/roofed-shelter.webp"><img src="../assets/screenshots/roofed-shelter.webp" alt="A small roofed nook next to an oak." width="100%"></a><br><b>A roof between walls.</b> The page shows it see-through. Grey hatching marks walls whose material was not recorded. Since 24 December 2026 such a nook, open on one side, keeps nothing off. <i>Replay, from before that day.</i></td>
 <td><a href="../assets/demonstrations/night-to-day.gif"><img src="../assets/demonstrations/night-to-day.gif" alt="Light returning to the same field from night to day." width="100%"></a><br><b>Night into day,</b> 400 times faster than life. <i>Replay.</i></td>
 </tr>
 </table>
@@ -39,7 +39,7 @@ Select a picture for its full size.
 <table>
 <tr>
 <td width="50%"><img src="../assets/demonstrations/felling-an-oak.gif" alt="An oak falls to the third axe blow." width="100%"><br><b>Felling an oak.</b> Three blows of an iron axe, then the fall, leaving wood where the tree stood. <i>Controlled scene.</i></td>
-<td width="50%"><img src="../assets/demonstrations/fire-by-friction.gif" alt="Rubbing a wheat patch until it burns." width="100%"><br><b>Fire by friction.</b> The surface heats with rubbing until it lights. The orange mark is the fire. Rain falling on the one who rubs would have prevented it. <i>Controlled scene.</i></td>
+<td width="50%"><img src="../assets/demonstrations/fire-by-friction.gif" alt="Rubbing a wheat patch until it burns, as the world allowed before 23 December 2026." width="100%"><br><b>Fire by friction.</b> The surface heats with rubbing until it lights. The orange mark is the fire. Rain falling on the one who rubs would have prevented it. Since 23 December 2026 no growing plant lights from a rub. <i>Controlled scene, from before that day.</i></td>
 </tr>
 <tr>
 <td><img src="../assets/demonstrations/raising-a-wall.gif" alt="Dungar joins wood until a wall stands." width="100%"><br><b>Raising a wall.</b> Dungar joins wood on one tile until it bears a wall. Six times faster than life. <i>Replay.</i></td>

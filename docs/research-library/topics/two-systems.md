@@ -6,6 +6,8 @@
 
 So far, deliberation as such has shown no benefit in what a pawn’s choices bring it: −0.0065 reward units, give or take 0.0208, on 4,634 decisions assigned by a coin. What the larger model is *told* has mattered. Shown what each option had brought the pawn before, it acted on futile ones in 4.5 of a hundred deliberations and without it in 8.0. That is the clearest effect of any change measured in the living world.
 
+The fast model was told what its pawn did last, and not what came of it. Asked again about 92 kept moments, with the last result written beside each option, it gave acts that had come to nothing 9.9 of a hundred points of its preference, against 25.1 untold. No pawn acted on those answers. Since 24 December 2026 a coin decides at each decision of the living world whether it is told, and nothing of that has been read yet.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../figures/own-tries.dark.svg">
   <img alt="Four differences with 95 percent intervals, in percentage points. Acting on an option that had come to nothing: −3.5, from −5.0 to −2.0. A first step that came to nothing: −3.4, from −5.8 to −0.9. Acting on an option with a gain: +5.6, from +3.2 to +8.0. Acting elsewhere when the first choice leaned futile: +12.8, from +0.8 to +24.8." src="../figures/own-tries.light.svg" width="720">
@@ -20,6 +22,7 @@ So far, deliberation as such has shown no benefit in what a pawn’s choices bri
 - These are the only findings of the living world that rest on **random assignment**. Each decision was assigned by a coin of its own.
 - All of it is **one world with nine pawns**. A decision taken by thought changes the moment in which the next is taken, so the two arms are not wholly apart.
 - The effect of the pawn’s own tries is an effect **on a choice**. Needs and survival were not its measures.
+- What the fast model does when it is [told its last results](../studies/2026-12/the-result-in-the-request.md) or [not told its goal](../studies/2026-12/the-goal-and-the-empty-act.md) was read from kept moments **asked again**, one thing changed at a time. That shows what the words do to an answer. It is another kind of evidence than the trials above, and says nothing yet of a day lived so.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../figures/worth-of-thought.dark.svg">
@@ -48,11 +51,15 @@ So far, deliberation as such has shown no benefit in what a pawn’s choices bri
 
 - Which moments deserve thought. The bar in use has not been tested against another rule.
 - Whether what helps a choice helps a life.
+- Whether a living pawn whose fast model is told its last results wastes less of its day.
 
 ## Studies
 
 | Study | What it found | Evidence | Direction |
 | --- | --- | --- | --- |
+| [Telling System 1 what its last acts came to](../studies/2026-12/the-result-in-the-request.md) | Told beside each option what it had come to the last time, the quick mind gave acts that had come to nothing 9.9 of a hundred points of its preference, against 25.1 untold. It is the answer of a model to kept moments, and not the conduct of a living pawn. | Not shown | ▲ benefit |
+| [A pawn’s own goal and the acts that came to nothing](../studies/2026-12/the-goal-and-the-empty-act.md) | The goal feeds some of the acts that come to nothing, and it feeds the useful ones too. Hidden, both fell. Telling the result lowered the empty ones as much and left the useful ones where they were, so the goal is left alone. | Not shown | ◆ mixed |
+| [What a pawn does after an act that came to nothing](../studies/2026-12/after-an-empty-act.md) | The mind that makes most decisions was told what its pawn did last and not what came of it. An act that came to nothing was liked more afterwards, for as long as its name stood among the last five. | Not shown | does not compare |
 | [What deliberation by a language model adds to a decision](../studies/2026-12/worth-of-thought.md) | No benefit of deliberation has been measured in the pawns’ own returns, on four times the November record. The estimate has settled near nought. | Working | = no measurable difference |
 | [Is a plan worth keeping?](../studies/2026-12/plans-trial.md) | With a plan kept there are fewer futile acts and also fewer goals completed and fewer recoveries. Taken together this does not show that planning helps. | Working | ◆ mixed |
 | [A talk that forgot why it was begun](../studies/2026-12/a-talk-that-keeps-its-aim.md) | In none of 22 did the reason reach the talk. Elena went to calm a fight and opened with a lesson about burning. A thought may now name what the talk is for, and that one talk keeps it until it ends. | Working | does not compare |

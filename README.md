@@ -66,7 +66,7 @@ On the night of 21 December 2026 a pawn called Sylvaren stood in the open, in wi
 
 It would be pleasant to end there, but the record does not allow it. The reflection was recalled in only three later decisions and cited in none. The sixteen rainy decisions before it fell within two short spells, so they are far fewer than sixteen independent observations. Nothing here shows that the reflection changed what Sylvaren did.
 
-What it concluded is also not the law. In this world rain stops friction only where it falls on the pawn: under a roof a rub lights even in the rain. No pawn had ever tried it. The whole story, with its counts and what they cannot show, is [a case of its own](docs/research-library/cases/sylvaren-and-the-rain.md), and the gap it opened became [a research question](docs/research-library/studies/2026-12/a-condition-from-evidence.md): can a mind learn *when* an act works?
+What it concluded is also not the law. In this world rain stops friction only where it reaches the pawn: where a roof keeps it off, a rub lights even in the rain. No pawn had ever tried it. The whole story, with its counts and what they cannot show, is [a case of its own](docs/research-library/cases/sylvaren-and-the-rain.md), and the gap it opened became [a research question](docs/research-library/studies/2026-12/a-condition-from-evidence.md): can a mind learn *when* an act works?
 
 ## Moments That Excited Me
 
@@ -111,11 +111,11 @@ For a week, a coin decided whether the slow part of a mind was told how its pawn
 <table>
   <tr>
     <td width="50%"><img src="docs/assets/demonstrations/felling-an-oak.gif" alt="A pawn strikes an oak with an axe until the tree falls and leaves wood on the ground." width="100%"></td>
-    <td width="50%"><img src="docs/assets/demonstrations/fire-by-friction.gif" alt="A pawn rubs a wheat patch until it catches fire." width="100%"></td>
+    <td width="50%"><img src="docs/assets/demonstrations/fire-by-friction.gif" alt="A pawn rubs a wheat patch until it catches fire, as the world allowed before 23 December 2026." width="100%"></td>
   </tr>
   <tr>
     <td><sub><b>Felling an oak.</b> Each blow cuts by its energy and the hardness of the wood. The third brings the tree down. <i>Controlled scene.</i></sub></td>
-    <td><sub><b>Fire by friction.</b> Rubbing heats a thing that lies in the world. If no rain falls on the one who rubs, it can light. <i>Controlled scene.</i></sub></td>
+    <td><sub><b>Fire by friction.</b> Rubbing heats a thing that lies in the world. If no rain falls on the one who rubs, it can light. Since 23 December 2026 only two dry, firm pieces do, and no growing plant. <i>Controlled scene, from before that day.</i></sub></td>
   </tr>
 </table>
 
@@ -126,7 +126,7 @@ A tile is one metre. Things are made of materials with density, hardness and hea
 - **Bodies** spend energy by what they do, lose heat to the air, tire, sicken and heal. A pawn carries what its arms can hold.
 - **Plants** regrow along a curve and bear by season. A stock taken to nothing takes long to recover.
 - **Weather** moves between clear, overcast, rain and fog. It changes light, sound, cold and fire.
-- **Shelter** is built piece by piece from what is at hand.
+- **Shelter** is built piece by piece from what is at hand. Only a closed room shelters: walls without a gap, a door in the last way out, and ground enough inside to live on. The walls keep the wind off, and a roof the rain.
 - **Death** is permanent. Nobody replaces the dead.
 
 <table>
@@ -138,7 +138,7 @@ A tile is one metre. Things are made of materials with density, hardness and hea
   <tr>
     <td><sub><b>Grassland and a lake.</b> <i>Replay.</i></sub></td>
     <td><sub><b>Forest meets mountain.</b> <i>Replay.</i></sub></td>
-    <td><sub><b>A shelter</b> that pawns raised. <i>Replay.</i></sub></td>
+    <td><sub><b>A roofed nook</b> that a pawn raised. Since 24 December 2026 one like it, open on a side, keeps nothing off. <i>Replay, from before that day.</i></sub></td>
   </tr>
 </table>
 
@@ -166,7 +166,7 @@ None is answered. The [research guide](docs/introduction/research-guide.md) conn
 
 ## What has been found
 
-94 studies, 337 recorded measures and 29 figures. 53 of the studies are negative, mixed or unsettled.
+97 studies, 353 recorded measures and 29 figures. 54 of the studies are negative, mixed or unsettled.
 
 They come from one long-running world and from many short offline ones, and each says which.
 
@@ -182,6 +182,12 @@ They come from one long-running world and from many short offline ones, and each
 **Limit.** The words changed a choice, not a life. Needs, survival and reward were not its measures, and nothing the pawn keeps was changed. The three secondary readings are uncorrected for their number.
 
 For a week, in the living world of nine pawns, a coin decided at each of 3,428 deliberations whether System 2 was shown what each option had brought this pawn before: 1,761 were shown it and 1,667 were not. It acted on an option that had come to nothing in 4.5 % against 8.0 %, a difference of −3.5 points (95 % interval −5.0 to −2.0). What was tested is the showing, and what improved is this choice. Lasting learning, the quality of a life and survival still wait for tests of their own. [Study](docs/research-library/studies/2026-12/own-tries.md)
+
+### The same question, put to the quick mind
+
+System 1 makes most of the decisions. It was told what its pawn did last, and not what came of it. So 92 kept moments of the living world, each with an act on offer that had just come to nothing, were put to it again, one thing changed at a time. With the last result written beside each option, such acts drew 9.9 of a hundred points of its preference, against 25.1 without it, and less in all eight pawns. With the pawn's own goal hidden instead, empty acts lost ground, and so did useful ones that suited the goal, so goals are left as they are.
+
+These are a model's answers to moments already lived, and no pawn acted on them. Since 24 December 2026 a coin decides, at each decision of the living world, whether System 1 is told. Whether fewer choices then come to nothing is being counted, and nothing is known of it yet. Whether a day goes better for it is another question again. [What was observed](docs/research-library/studies/2026-12/after-an-empty-act.md) · [Results](docs/research-library/studies/2026-12/the-result-in-the-request.md) · [Goals](docs/research-library/studies/2026-12/the-goal-and-the-empty-act.md)
 
 ### A practice came to be held by most
 
@@ -242,7 +248,7 @@ Pawns speak in sentences, and underneath each sentence is an act of speech: a gr
   <img src="docs/assets/demonstrations/blow-and-reaction.gif" alt="One pawn swings an axe at another. The struck pawn flashes red on the same frame the weapon lands." width="62%">
 </p>
 
-<p align="center"><sub><b>A blow and its effect,</b> on one frame. A <i>controlled scene</i> with no mind involved. In the living world a blow interrupts what its victim was doing or thinking, unless it is itself attacking or fleeing. What to do about it is the victim's own decision.</sub></p>
+<p align="center"><sub><b>A blow and its effect,</b> on one frame. A <i>controlled scene</i> with no mind involved. In the living world a blow interrupts what its victim was doing or thinking, unless it is already fleeing. What to do about it is the victim's own decision.</sub></p>
 
 Pawns have traded, given food (at times to one who was sick), taught skills, lied and quarrelled. They have formed no lasting groups, no shared customs and nothing that could be called an institution.
 
@@ -266,7 +272,7 @@ Everything the observer sees and counts is read from the record. None of it ever
 - **One benefit of experience has been shown, and it is a benefit to a choice.** No mechanism of learning has been shown to better a life against a control. Several have been tested and showed nothing measurable.
 - **Knowledge is rarely conditional.** A pawn can learn that an act often fails without learning when.
 - **Causes are not reported.** When an act comes to nothing, a pawn must work out why, and reflections are sometimes confidently wrong.
-- **Minds are not yet fully confined to what their bodies perceive.** A pawn that gives something, or says something, learns from how much the other's regard for it really changed, which it has no way to see. And walks are planned over ground the walker has not seen. Three more such gaps were closed on 22 and 23 December 2026: one who strikes another no longer learns how much regard the blow cost it, [who struck](docs/research-library/studies/2026-12/who-struck-it.md) is now known only to a victim that made them out, and [one who watches another at work](docs/research-library/studies/2026-12/what-an-onlooker-sees.md) learns only from what its own eyes had of the act.
+- **Minds are not yet fully confined to what their bodies perceive.** Walks are planned over ground the walker has not seen, and imagination runs on the world's own laws. Four more such gaps were closed between 22 and 24 December 2026: one who gives something, or says something, learns what the other's face or answer shows and no longer how much its regard really changed; one who strikes another no longer learns how much regard the blow cost it; [who struck](docs/research-library/studies/2026-12/who-struck-it.md) is now known only to a victim that made them out; and [one who watches another at work](docs/research-library/studies/2026-12/what-an-onlooker-sees.md) learns only from what its own eyes had of the act.
 - **A lethal fear cannot be unlearned,** even when it is mistaken.
 - **One long-running world is one sample.** Nine pawns who share it are not nine independent observations.
 - **Offline worlds use very simple minds.** They test physics and stability, and say little about minds driven by models.

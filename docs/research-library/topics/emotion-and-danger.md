@@ -13,7 +13,7 @@ By three routes of very different speed. Reflexes meet a body’s critical need 
 
 **Reading.** Before the change a struck pawn first finished what its mind was waiting on, some 3.5 to 9 seconds. After it, the median time to asking for a new decision was 17 to 61 ms, with a tail to 293 ms in one that was reflecting.
 
-**Limit.** This is the time to asking, not to acting. With delays set by hand, a new act began after some 350 to 450 ms, and after 5.4 seconds in a sleeper. A pawn already attacking or fleeing goes on with it, and is not shown. Asking sooner is no evidence of choosing better.
+**Limit.** This is the time to asking, not to acting. With delays set by hand, a new act began after some 350 to 450 ms, and after 5.4 seconds in a sleeper. A pawn already attacking or fleeing went on with it that day, and is not shown. Since 23 December an attack ends too. Asking sooner is no evidence of choosing better.
 
 ## How strong is the evidence?
 
@@ -25,7 +25,7 @@ By three routes of very different speed. Reflexes meet a body’s critical need 
 
 - Fear is the best thing passed on in this world, and [it is too strong](../cases/a-fear-that-travelled.md). Twelve in thirteen say the act kills. It does not, and nothing can now teach otherwise.
 - A body that has been poisoned does learn which food did it, and pawns [were poisoned again](../studies/2026-12/sickness-and-blame.md) all the same: in 36 of 45 later cases by a food already blamed, mostly in meals they decided on.
-- Two rules of harm disagree. By the laws of matter a [bare fist does nothing](../studies/2026-12/how-long-a-blow-should-take.md). By the older rule for attacks it takes 4.6 of 100.
+- Until 23 December 2026 two rules of harm disagreed. By the laws of matter a [bare fist did nothing](../studies/2026-12/how-long-a-blow-should-take.md). By the older rule for attacks it took 4.6 of 100. Now both ways of striking harm by one law, in which a fist takes a little under 3.
 
 ## What is not known
 

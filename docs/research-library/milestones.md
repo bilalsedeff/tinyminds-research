@@ -671,7 +671,7 @@ Tables of what each act had come to were frozen on four earlier days and asked t
 
 **22 December 2026** · engineering milestone · evidence: **Working** · *First demonstrated in a controlled scene*
 
-Elena had been struck by a friend and went on choosing what to say. From this day a blow ends what its victim’s mind is waiting for, and a new decision is asked for. A pawn already attacking or fleeing goes on with that. What to do about the blow is still the victim’s own decision.
+Elena had been struck by a friend and went on choosing what to say. From this day a blow ends what its victim’s mind is waiting for, and a new decision is asked for. A pawn already attacking or fleeing went on with that. Since 23 December only one that is fleeing does. What to do about the blow is still the victim’s own decision.
 
 **What it does not show.** Faster is not wiser. Two natural blows were read that day: one fell on a pawn that was itself attacking, which went on for 120 seconds, and one on a sleeper, who chose to sleep on.
 

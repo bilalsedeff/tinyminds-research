@@ -57,11 +57,13 @@ The world is a land of about two kilometres on a side. Everything in it is made 
 
 Bodies follow a balance of energy. Work and shivering cost food, the air takes heat, a load slows and tires. Plants regrow and bear by season. One sky covers the world.
 
-The laws are local. A rub lights nothing while rain falls on the pawn who rubs, unless a roof covers it. Whether the fire then goes on burning depends on a roof over the *fire*. So a pawn under a roof can light a fire in the rain, and it goes out at once if the fuel lies in the open.
+The laws are local. A rub lights only a dead, dry piece that lies on the ground, such as a branch or a log, and only with another firm, dry piece in the hand. It lights nothing while rain reaches the pawn who rubs, and whether the fire then goes on burning depends on whether rain reaches the *fire*. So a pawn that a roof keeps dry can light a fire in the rain, and it goes out at once if the fuel lies in the open.
+
+Since 24 December 2026 only a closed room shelters a body: walls without a gap, a door in the last way out, and ground enough inside to live on. The walls keep the wind off, and a roof the rain and the open sky. A pawn is not told what makes a shelter.
 
 **What experience changes.** Nothing in the laws. Practice makes a pawn's hands faster and surer within them.
 
-**Known limits.** Talking, trading, attacking and fleeing have effects written by hand instead of derived from laws. There are no doors and no large animals, and fire does not yet spread by heat. The law of friction reads the weather at the pawn and not at the fuel, which our own tests list as an inconsistency.
+**Known limits.** Talking, trading, attacking and fleeing are in part written by hand instead of derived from laws. There are no large animals. Fire goes on by heat to what is dry beside it since 23 December 2026, but it burns no body that stands in it, and no pawn foresees that it will go on. The law of friction reads the weather at the pawn and not at the fuel, which our own tests list as an inconsistency.
 
 Topic: [world and body](../research-library/topics/world-and-body.md)
 
@@ -73,7 +75,7 @@ Things give off light, sound, smell and heat, and a perceiver judges what reache
 
 **What experience changes.** Who and what is recognised, and what has become familiar enough to ignore.
 
-**Known limits.** The vocabulary is ours, so a pawn sees "wheat" from its first day and does not have to form the category. The words are a strong prior, and results should be read with that in mind. Three exceptions to the principle remain: one who gives something, or says something, learns from how much the other's regard for it really changed (for one who strikes another this ended on 23 December 2026); walks are planned over ground the walker has not seen; and imagination runs on the world's own laws.
+**Known limits.** The vocabulary is ours, so a pawn sees "wheat" from its first day and does not have to form the category. The words are a strong prior, and results should be read with that in mind. Two exceptions to the principle remain: walks are planned over ground the walker has not seen, and imagination runs on the world's own laws. Another ended on 24 December 2026: one who gave something, or said something, learned from how much the other's regard for it had really changed, and now learns only from what the other's face or answer shows. For one who strikes another it had ended a day before.
 
 Topic: [perception](../research-library/topics/perception.md)
 
@@ -83,7 +85,7 @@ Topic: [perception](../research-library/topics/perception.md)
 
 The options of the moment are listed: what can be done here, with what the pawn perceives or remembers. System 1 states a preference over them. That preference is weighed with what each act has been worth to this pawn, with what imagination foresees of it, and with some exploration of the unfamiliar. Where a decision deserves it, System 2 reads the moment and may choose differently. What thinking has been worth is itself learned.
 
-A choice becomes an *intention*, which is carried on step by step without asking a model again. Events interrupt it by their importance, and a blow is met before every other event. Only a pawn already attacking or fleeing goes on with it.
+A choice becomes an *intention*, which is carried on step by step without asking a model again. Events interrupt it by their importance, and a blow is met before every other event. Only a pawn that is already fleeing goes on.
 
 **What experience changes.** Learned values, the estimated worth of thinking, how long acts take.
 

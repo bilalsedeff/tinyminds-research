@@ -38,7 +38,7 @@ Mostly, and the exceptions have been the project’s most instructive faults. Th
 ## What is not known
 
 - Whether a mind that is told *how well* it could see would decide better.
-- What leaks remain. A pawn that gives something, or says something, is paid by how much the other's regard for it really changed, which it cannot see. For one that strikes another this ended on 23 December 2026. Its walks are planned over ground it has not seen. The [known exceptions](../../../README.md#limitations) are listed on the front page.
+- What leaks remain. A pawn's walks are planned over ground it has not seen, and its imagination runs on the true laws of the world. One leak more was closed on 24 December 2026: a pawn that gave something, or said something, was paid by how much the other's regard for it had really changed, which it cannot see. It is now paid by the face it makes out, or by the tone of the answer. For one that strikes another this had ended a day before. The [known exceptions](../../../README.md#limitations) are listed on the front page.
 - Whether anyone lives better, or worse, for being told only what it saw.
 
 ## Studies
