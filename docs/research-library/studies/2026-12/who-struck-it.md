@@ -36,7 +36,7 @@
 
 - Two natural blows. The rule is shown by scenes made for it, and in the living world only once.
 - The victim’s regard was at its lowest already, so that it did not fall further proves nothing.
-- The striker is still paid by how much regard it lost, which it cannot see. That leak is open.
+- On the day of this study the striker was still paid by how much regard it had lost, which it could not see. That ended the next morning, 23 December 2026: a striker is now told what it saw, and nothing of what the blow did to its victim's opinion of it.
 
 ## What came of it
 

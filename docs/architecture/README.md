@@ -73,7 +73,7 @@ Things give off light, sound, smell and heat, and a perceiver judges what reache
 
 **What experience changes.** Who and what is recognised, and what has become familiar enough to ignore.
 
-**Known limits.** The vocabulary is ours, so a pawn sees "wheat" from its first day and does not have to form the category. The words are a strong prior, and results should be read with that in mind. Three exceptions to the principle remain: one who strikes another learns from how much regard the blow really cost it; walks are planned over ground the walker has not seen; and imagination runs on the world's own laws.
+**Known limits.** The vocabulary is ours, so a pawn sees "wheat" from its first day and does not have to form the category. The words are a strong prior, and results should be read with that in mind. Three exceptions to the principle remain: one who gives something, or says something, learns from how much the other's regard for it really changed (for one who strikes another this ended on 23 December 2026); walks are planned over ground the walker has not seen; and imagination runs on the world's own laws.
 
 Topic: [perception](../research-library/topics/perception.md)
 
