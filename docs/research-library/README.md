@@ -2,7 +2,7 @@
 
 What has been measured in this artificial world, how, and how much each finding can carry. Results that showed nothing, did harm or turned out wrong stand beside the rest.
 
-97 studies, 356 recorded measures and 29 figures. 54 of the studies are negative, mixed or unsettled.
+97 studies, 358 recorded measures and 29 figures. 54 of the studies are negative, mixed or unsettled.
 
 [Topics](./topics/README.md) · [Studies](./studies/README.md) · [Figures](./figures/README.md) · [Cases](./cases/README.md) · [Milestones](./milestones.md) · [Compendium](./compendium/README.md) · [Methods](./methods/README.md)
 

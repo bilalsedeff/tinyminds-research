@@ -45,7 +45,7 @@ The fast model was told what its pawn did last, and not what came of it. Asked a
 
 **Reading.** Plans kept went with fewer futile acts, but also with fewer goals completed and fewer recoveries. Read together they do not show that planning helps.
 
-**Limit.** An exploratory reading of a trial with no fixed end, several measures and no correction for their number. A window with fewer acts scores lower on every count, so the three differences may be one.
+**Limit.** An exploratory reading of a trial with no fixed end, several measures and no correction for their number. The intervals drawn are made for a single look: by the margin that holds at every look, only the fewer recoveries are told apart from nothing. A window with fewer acts scores lower on every count, so the three differences may be one.
 
 ## What is not known
 
@@ -57,11 +57,11 @@ The fast model was told what its pawn did last, and not what came of it. Asked a
 
 | Study | What it found | Evidence | Direction |
 | --- | --- | --- | --- |
+| [Is a plan worth keeping?](../studies/2026-12/plans-trial.md) | With a plan kept every count is somewhat lower: fewer futile acts, and fewer goals completed. Read by the margin that is right at every look, which a trial looked at every day needs, none of it but the recoveries is told apart from nothing, and the share of what was begun and completed is the same. It does not show that planning helps, nor that it harms. | Working | ◆ mixed |
 | [Telling System 1 what its last acts came to](../studies/2026-12/the-result-in-the-request.md) | Told beside each option what it had come to the last time, the quick mind gave acts that had come to nothing 9.9 of a hundred points of its preference, against 25.1 untold. It is the answer of a model to kept moments, and not the conduct of a living pawn. | Not shown | ▲ benefit |
 | [A pawn’s own goal and the acts that came to nothing](../studies/2026-12/the-goal-and-the-empty-act.md) | The goal feeds some of the acts that come to nothing, and it feeds the useful ones too. Hidden, both fell. Telling the result lowered the empty ones as much and left the useful ones where they were, so the goal is left alone. | Not shown | ◆ mixed |
 | [What a pawn does after an act that came to nothing](../studies/2026-12/after-an-empty-act.md) | The mind that makes most decisions was told what its pawn did last and not what came of it. An act that came to nothing was liked more afterwards, for as long as its name stood among the last five. | Not shown | does not compare |
 | [What deliberation by a language model adds to a decision](../studies/2026-12/worth-of-thought.md) | No benefit of deliberation has been measured in the pawns’ own returns, on four times the November record. The estimate has settled near nought. | Working | = no measurable difference |
-| [Is a plan worth keeping?](../studies/2026-12/plans-trial.md) | With a plan kept there are fewer futile acts and also fewer goals completed and fewer recoveries. Taken together this does not show that planning helps. | Working | ◆ mixed |
 | [A talk that forgot why it was begun](../studies/2026-12/a-talk-that-keeps-its-aim.md) | In none of 22 did the reason reach the talk. Elena went to calm a fight and opened with a lesson about burning. A thought may now name what the talk is for, and that one talk keeps it until it ends. | Working | does not compare |
 | [How much does what was learned weigh in a choice?](../studies/2026-12/learned-value-in-the-choice.md) | Little. What a pawn has learned an act to be worth moved the chances of its options by 0.016 on average. It decides near ties and leaves the rest to System 1, whose preferences span about a hundred times as much. | Working | does not compare |
 | [Telling System 2 what its pawn’s own tries came to](../studies/2026-12/own-tries.md) | Shown what each option had brought its pawn before, System 2 acted on one that had come to nothing in 4.5 % of its decisions, against 8.0 % without. It is a benefit to this one kind of choice, and the clearest effect of any change yet measured in the living world. | Helpful | ▲ benefit |

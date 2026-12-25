@@ -2,14 +2,14 @@
 
 *Do pawns who keep the plans their thought names complete more, recover more and waste less?*
 
-**In short.** With a plan kept there are fewer futile acts and also fewer goals completed and fewer recoveries. Taken together this does not show that planning helps.
+**In short.** With a plan kept every count is somewhat lower: fewer futile acts, and fewer goals completed. Read by the margin that is right at every look, which a trial looked at every day needs, none of it but the recoveries is told apart from nothing, and the share of what was begun and completed is the same. It does not show that planning helps, nor that it harms.
 
 |  |  |
 | --- | --- |
 | Evidence | **Working** · ◆ mixed |
 | Obtained by | Live randomized trial |
 | Standing today | In the living world |
-| Period | 2026-11-07 to 2026-12-22 |
+| Period | 2026-11-07 to 2026-12-25 |
 | World | The living world, nine pawns, still running. |
 | Minds | System 1: jev-1.13.0. System 2: a local 9B model (qwen3.5-9b). |
 | Numbers | Computed again from the kept records |
@@ -22,7 +22,7 @@
 
 **Reading.** Plans kept went with fewer futile acts, but also with fewer goals completed and fewer recoveries. Read together they do not show that planning helps.
 
-**Limit.** An exploratory reading of a trial with no fixed end, several measures and no correction for their number. A window with fewer acts scores lower on every count, so the three differences may be one.
+**Limit.** An exploratory reading of a trial with no fixed end, several measures and no correction for their number. The intervals drawn are made for a single look: by the margin that holds at every look, only the fewer recoveries are told apart from nothing. A window with fewer acts scores lower on every count, so the three differences may be one.
 
 ## How it was done
 
@@ -39,12 +39,14 @@
 
 ## What was measured
 
-| Measure | Value | Difference | Unit | Uncertainty | n | Role |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Goals completed, 21 November](../../measures.md#count-per-window) |  | **−0.08** | a window | ±1.90 (95 % confidence interval) | 673 and 620 windows | Primary |
-| [Goals completed, 22 December](../../measures.md#count-per-window) |  | **−2.18** | a window | ±1.64 (95 % confidence interval) | 9 pawns | Primary |
-| [Recoveries after a failure, 22 December](../../measures.md#count-per-window) |  | **−0.59** | a window | ±0.26 (95 % confidence interval) | 9 pawns | Primary |
-| [Futile acts of the hands, 22 December](../../measures.md#count-per-window) |  | **−0.92** | a window | ±0.41 (95 % confidence interval) | 9 pawns | Primary |
+| Measure | Value | Against | Difference | Unit | Uncertainty | n | Role |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Goals completed, 21 November](../../measures.md#count-per-window) |  |  | **−0.08** | a window | ±1.90 (95 % confidence interval) | 673 and 620 windows | Primary |
+| [Goals completed, 22 December](../../measures.md#count-per-window) |  |  | **−2.18** | a window | ±1.64 (95 % confidence interval) | 9 pawns | Primary |
+| [Recoveries after a failure, 22 December](../../measures.md#count-per-window) |  |  | **−0.59** | a window | ±0.26 (95 % confidence interval) | 9 pawns | Primary |
+| [Futile acts of the hands, 22 December](../../measures.md#count-per-window) |  |  | **−0.92** | a window | ±0.41 (95 % confidence interval) | 9 pawns | Primary |
+| [Goals completed, 24 December, by the margin that holds at every look](../../measures.md#count-per-window) |  |  | **−1.85** | a window | ±2.18 (95 % margin right at every look, over the pawns’ own coin tosses) | 2,935 windows kept, 2,917 let go, 9 pawns | Primary |
+| [Share of what ended in a window that was completed, a plan kept less a plan let go, on 25 December](../../measures.md#share) |  | 83.3 | **0.5** | points | ±2.3 (95 % margin right at every look, over the pawns’ own coin tosses) | 147 and 169 windows that kept the share, of 3,125 and 3,134 | Secondary |
 
 ## What it does not show
 
@@ -54,7 +56,13 @@
 
 ## What came of it
 
-None yet. Half the plans are still let go.
+On 25 December the third case written beforehand was met: the share completed is neither lower nor higher, by a margin narrow enough to say so. Plans stay, half of them still let go by the coin, while what a plan does in the hours right after it is made is read more closely.
+
+## Corrections
+
+| Was said | Now read as |
+| --- | --- |
+| On 22 December fewer goals were said to be completed with a plan kept (−2.18 ± 1.64), by an interval made for a single look | By the margin that holds at every look, −1.85 ± 2.18 on 24 December. By the other plans would have been taken out that day |
 
 ## Related
 
@@ -62,7 +70,7 @@ None yet. Half the plans are still let go.
 
 ## Source
 
-The project’s own research record of 22 December 2026.
+The project’s own research record of 25 December 2026.
 
 ---
 

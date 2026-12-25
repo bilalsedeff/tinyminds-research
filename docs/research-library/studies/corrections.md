@@ -4,6 +4,7 @@ Statements this project made and later withdrew or narrowed. The first wording s
 
 | Study | Was said | Now read as |
 | --- | --- | --- |
+| [Is a plan worth keeping?](./2026-12/plans-trial.md) | On 22 December fewer goals were said to be completed with a plan kept (−2.18 ± 1.64), by an interval made for a single look | By the margin that holds at every look, −1.85 ± 2.18 on 24 December. By the other plans would have been taken out that day |
 | [What a pawn does after an act that came to nothing](./2026-12/after-an-empty-act.md) | 203 moments | 202 moments, one of them counted twice |
 | [What a pawn does after an act that came to nothing](./2026-12/after-an-empty-act.md) | The name in the list of recent acts is the root of the repeats. | The result is what is missing. Taking the list away did not lower the share of empty acts. |
 | [What deliberation by a language model adds to a decision](./2026-12/worth-of-thought.md) | On 7 November: +0.06 for thought where deserved, and −0.11 ± 0.04 just below the bar. | Both came of a few dozen decisions. On the larger record both are near nought. |

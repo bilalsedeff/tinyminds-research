@@ -110,7 +110,7 @@ Studies: [Telling System 2 what its pawn’s own tries came to](../studies/2026-
 
 **Reading.** Plans kept went with fewer futile acts, but also with fewer goals completed and fewer recoveries. Read together they do not show that planning helps.
 
-**Limit.** An exploratory reading of a trial with no fixed end, several measures and no correction for their number. A window with fewer acts scores lower on every count, so the three differences may be one.
+**Limit.** An exploratory reading of a trial with no fixed end, several measures and no correction for their number. The intervals drawn are made for a single look: by the margin that holds at every look, only the fewer recoveries are told apart from nothing. A window with fewer acts scores lower on every count, so the three differences may be one.
 
 Studies: [Is a plan worth keeping?](../studies/2026-12/plans-trial.md)
 
