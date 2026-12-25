@@ -33,7 +33,7 @@ Much passes. On 13 November 957 lines were spoken, and by 22 December 97 skills 
 
 ## Where findings disagree
 
-- Promises of peace are mostly kept, 144 against 9 broken. Promises of goods are mostly not, 94 against 225. Peace asks only that nothing be done.
+- Promises of peace are mostly kept, 144 against 9 broken. Promises of goods are mostly not, 94 against 225. Peace asks only that nothing be done. Of the broken promises of goods that could be followed whole, in most the debtor had never held the thing.
 - Most words found false were lies, and [one in five was honest](../studies/2026-11/honest-words-belied.md). The hearer’s trust fell all the same.
 - Offline, a search for company brought pawns together. In the living world [it led two of them away from everyone](../studies/2026-11/why-they-seldom-meet.md), and it was withdrawn.
 
@@ -50,7 +50,7 @@ Much passes. On 13 November 957 lines were spoken, and by 22 December 97 skills 
 | [Learning by watching, from what the watcher could see](../studies/2026-12/what-an-onlooker-sees.md) | Until 22 December one who watched another was told more than it could see: the tool, what a blow gave, how much a hurt took. Told only what its own eyes had, it still learns nearly everything near by and about two thirds at the edge of sight. | Working | ◆ mixed |
 | [Talk, trade, homes and bands over seven weeks](../studies/2026-12/society-by-day.md) | All nine have had a home since 9 November. Talk, trade and gifts go on every day without lasting growth, and hardly any pawns keep together. | Working | does not compare |
 | [Who taught whom](../studies/2026-12/social-learning-of-skills.md) | Nearly half of the skills alive today came from someone else, mostly by watching. Most lessons in words taught what the learner already knew. | Working | ◆ mixed |
-| [Promises kept and broken](../studies/2026-12/promises-kept-and-broken.md) | Peace is kept more than nine times in ten, which asks only that nothing be done. Goods promised are mostly not brought: fewer than one promise in three was kept. | Working | ◆ mixed |
+| [Promises kept and broken](../studies/2026-12/promises-kept-and-broken.md) | Peace is kept more than nine times in ten, which asks only that nothing be done. Goods promised are mostly not brought: fewer than one promise in three was kept. Where a broken one could be followed from the word to its end, the debtor had mostly never held the thing, though it had taken that very thing from the ground before. | Working | ◆ mixed |
 | [A talk that forgot why it was begun](../studies/2026-12/a-talk-that-keeps-its-aim.md) | In none of 22 did the reason reach the talk. Elena went to calm a fight and opened with a lesson about burning. A thought may now name what the talk is for, and that one talk keeps it until it ends. | Working | does not compare |
 | [A rule about talk, credited by the walk to the talk](../studies/2026-12/a-rule-credited-by-a-walk.md) | The rule never heard how the talks went. It was judged by the walk that led to them, and shown to its pawn as something that had worked. | Working | ? uncertain |
 | [“Your reed roof”](../studies/2026-12/someone-elses-roof.md) | A pawn’s own roof was “your reed roof” in its mind, and it told others of it in those words. Each hearer then believed in a roof of its own that it had never built. | Working | ▼ harm |
